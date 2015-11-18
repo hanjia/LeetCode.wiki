@@ -11,4 +11,11 @@ Key Points:
 ### In-place Removal Problems (Problem 26, 27)
 Traverse the array and set two pointers. Use the second pointer's value to replace the first pointer's value
 
-### Search For Position Problems (Problem 33, 34, 35)
+
+### Combination Problems (Problem 39, 40)
+
+
+### Permutation Problems (Problem 46, 47)
+
+
+
