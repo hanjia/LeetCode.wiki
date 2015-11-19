@@ -20,10 +20,25 @@ Problem 27
 Key Points: 1) Traverse the array --> Time Complexity (n); 2) set two pointers. Use the second pointer's value to replace the first pointer's value
 
 
-### Combination Problems (Problem 39, 40)
+### Search Position Problems
+Problem 33
 
+Problem 34
 
-### Permutation Problems (Problem 46, 47)
+Problem 35
 
+Key Points: Follow Binary Search approach
+
+### Combination Problems
+Problem 39
+
+Problem 40
+
+Key Points:
+
+### Permutation Problems
+Problem 46
+
+Problem 47
 
 
