@@ -13,12 +13,11 @@ Key Points: 1) Sort the array if necessary; 2) Use hash map to store the value e
 
 
 ### In-place Removal Problems
-Problem 26
+Problem 26 Remove Duplicates From Sorted Array
 
-Problem 27
+Problem 27 Remove Element
 
-Key Points: 1) Traverse the array --> Time Complexity (n); 2) set two pointers. Use the second pointer's value to replace the first pointer's value
-
+Key Points: 1) Traverse the array --> Time Complexity (n); 2) Set two pointers: use the second pointer's value to replace the first pointer's value
 
 ### Search Position Problems
 Problem 33
@@ -27,7 +26,7 @@ Problem 34
 
 Problem 35
 
-Key Points: Follow Binary Search approach
+Key Points: Follow binary search approach
 
 ### Combination Problems
 Problem 39
