@@ -4,7 +4,7 @@
 
 [Problem 15 Three Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem15_3Sum.java)
 
-Problem 16 Three Sum Closet
+[Problem 16 Three Sum Closet](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem16_3SumClosest.java)
 
 Problem 18 Four Sum
 
