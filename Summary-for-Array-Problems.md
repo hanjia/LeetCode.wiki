@@ -1,8 +1,8 @@
 ### Fixed Sum Problems
 
-Problem 1 Two Sum
+[Problem 1 Two Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem1_TwoSum.java)
 
-Problem 15 Three Sum
+[Problem 15 Three Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem15_3Sum.java)
 
 Problem 16 Three Sum Closet
 
@@ -39,5 +39,4 @@ Key Points:
 Problem 46
 
 Problem 47
-
 
