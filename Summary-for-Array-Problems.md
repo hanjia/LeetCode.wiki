@@ -9,7 +9,7 @@ Problem 16 Three Sum Closet
 Problem 18 Four Sum
 
 
-Key Points: 1) Sort the array if necessary; 2) Use hash map to store the value examined; 3) Set two pointers 
+Key Points: 1) Sort the array if necessary; 2) Use hash map to store the value examined; 3) Set two pointers - one at the start and the other at the end 
 
 
 ### In-place Removal Problems
@@ -17,7 +17,7 @@ Problem 26 Remove Duplicates From Sorted Array
 
 Problem 27 Remove Element
 
-Key Points: 1) Traverse the array --> Time Complexity (n); 2) Set two pointers: use the second pointer's value to replace the first pointer's value
+Key Points: 1) Traverse the array --> Time Complexity (n); 2) Set two pointers - use the second pointer's value to replace the first pointer's value
 
 ### Search Position Problems
 Problem 33
