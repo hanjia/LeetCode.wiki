@@ -6,8 +6,8 @@
 
 [Problem 16 Three Sum Closet](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem16_3SumClosest.java)
 
-Problem 18 Four Sum
-
+[Problem 18 Four Sum]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem18_4Sum.java)
 
 Key Points: 1) Sort the array if necessary; 2) Use hash map to store the value examined; 3) Set two pointers - one at the start and the other at the end 
 
