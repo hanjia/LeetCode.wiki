@@ -22,13 +22,16 @@ Key Points: 1) Sort the array if necessary; 2) Use hash map to store the value e
 Key Points: 1) Traverse the array --> Time Complexity (n); 2) Set two pointers - use the second pointer's value to replace the first pointer's value
 
 ### Search Position Problems
-Problem 33
+[Problem 33 Search in Rotate Sorted Array]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem33_SearchInRotatedSortedArray.java)
 
-Problem 34
+[Problem 34 Search for A Range]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem34_SearchForARange.java)
 
-Problem 35
+[Problem 35 Search Insert Position]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem35_SearchInsertPosition.java)
 
-Key Points: Follow binary search approach
+Key Points: (1) Follow binary search approach; (2) Need to pay special attention to edge cases and duplicates 
 
 ### Combination Problems
 Problem 39
