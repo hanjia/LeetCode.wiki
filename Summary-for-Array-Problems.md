@@ -13,9 +13,11 @@ Key Points: 1) Sort the array if necessary; 2) Use hash map to store the value e
 
 
 ### In-place Removal Problems
-Problem 26 Remove Duplicates From Sorted Array
+[Problem 26 Remove Duplicates From Sorted Array]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem26_RemoveDuplicatesFromSortedArray.java)
 
-Problem 27 Remove Element
+[Problem 27 Remove Element]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
 
 Key Points: 1) Traverse the array --> Time Complexity (n); 2) Set two pointers - use the second pointer's value to replace the first pointer's value
 
