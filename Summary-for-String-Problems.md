@@ -7,30 +7,36 @@
 
 
 ### Number-String Conversion Problems
-[Problem 7]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem13_RomanToInteger.java)
+[Problem 7 Reverse Integer]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem7_ReverseInteger.java)
 
-[Problem 8]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem13_RomanToInteger.java)
+[Problem 8 String to Integer]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem8_StringToInteger.java)
 
-[Problem 12]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem13_RomanToInteger.java)
+[Problem 12 Integer to Roman]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem12_IntegerToRoman.java)
 
-[Problem 13]
+[Problem 13 Roman to Integer]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem13_RomanToInteger.java)
 
 
 ### Parentheses Problems
-[Problem 20]
+[Problem 20 Valid Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem20_ValidParentheses.java)
 
-[Problem 22]
+[Problem 22 Generate Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem22_GenerateParentheses.java)
+
+Key Point: Could use stack to store '('
+
 
 
 ### Palindrome Problems
-[Problem 9]
+[Problem 9 Palindrome Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem9_PalindromeNumber.java)
 
-[Problem 135]
+[Problem 135 Valid Palindrome]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem135_ValidPalindrome.java)
+
+Key Point: Use two pointers
+
