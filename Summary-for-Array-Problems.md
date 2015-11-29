@@ -1,8 +1,10 @@
 ### Fixed Sum Problems
 
 [Problem 1 Two Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem1_TwoSum.java)
+#### Algorithm: Use a hash map to store the residual. Time Complexity: O(n), Space Complexity: O(n)
 
 [Problem 15 Three Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem15_3Sum.java)
+#### Algorithm: Time Complexity: O(n), Space Complexity: O(n)
 
 [Problem 16 Three Sum Closet](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem16_3SumClosest.java)
 
@@ -46,4 +48,3 @@ Key Points: Use backtracking
 Problem 46
 
 Problem 47
-
