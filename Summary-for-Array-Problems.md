@@ -40,7 +40,7 @@ Key Points: (1) Follow binary search approach; (2) Need to pay special attention
 [Problem 40 Combination Sum 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem40_CombinationSum2.java)
 
-Key Points:
+Key Points: Use backtracking
 
 ### Permutation Problems
 Problem 46
