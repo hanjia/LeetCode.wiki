@@ -34,9 +34,11 @@ Key Points: 1) Traverse the array --> Time Complexity (n); 2) Set two pointers -
 Key Points: (1) Follow binary search approach; (2) Need to pay special attention to edge cases and duplicates 
 
 ### Combination Problems
-Problem 39
+[Problem 39 Combination Sum]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem39_CombinationSum.java)
 
-Problem 40
+[Problem 40 Combination Sum 2]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem40_CombinationSum2.java)
 
 Key Points:
 
