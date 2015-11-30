@@ -2,7 +2,7 @@
 [Problem 3 Find Longest Sub String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem3_LongestSubstring.java)
 
-Algorithm: Create an array of integer with size 256. Index - ascii code for the character; Value - the location for the most recent occurrence of the character; Use two pointers: start and end. The start pointer will be used to track the start of the substring so if a repeating character encountered. The end pointer will keep moving forward to the end of the string.
+Algorithm: Create an array of integer with size 256 (Index - ascii code for the character; Value - the location for the most recent occurrence of the character); Use two pointers - start and end. The start pointer will be used to track the start of the substring so if a repeating character encountered. The end pointer will keep moving forward to the end of the string.
 
 Time Complexity: O(n), Space Complexity: O(n).
 
