@@ -24,7 +24,7 @@ Algorithm: Use a dictionary to store pairs with the same sum; Traverse the array
 [Problem 26 Remove Duplicates From Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem26_RemoveDuplicatesFromSortedArray.java)
 
-Algorithm: Use a hash map to store the residual (sum - current value). Time Complexity: O(n), Space Complexity: O(n).
+Algorithm: 
 
 [Problem 27 Remove Element]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
