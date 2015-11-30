@@ -2,16 +2,16 @@
 [Problem 3 Find Longest Sub String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem3_LongestSubstring.java)
 
-Algorithm: Create an array of integer with size 256 (Index - ascii code for the character; Value - the location for the most recent occurrence of the character); Use two pointers - start and end. The start pointer will be used to track the start of the substring so if a repeating character encountered. The end pointer will keep moving forward to the end of the string.
+Algorithm: Create an array of integer with size as 256 (Index - ascii code for the character; Value - the location of the most recent occurrence of the character); Use two pointers - start and end. The start pointer will be used to track the start of the substring. The end pointer will keep moving forward to the end of the string.
 
-Time Complexity: O(n), Space Complexity: O(n).
+Time Complexity: O(n), Space Complexity: 1.
 
 [Problem 242 Valid Anagram]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem242_ValidAnagram.java)
 
-Algorithm:
+Algorithm: Create an array of integer with size as 26 because the string contains only lowercase alphabets (Index - the order of the alphabet in alphabet list; Value - counter for the alphabet); Traverse the two strings at the same time; Always increment the counter for the character in the first string while decrement the counter for the character in the second string.
 
-Time Complexity:
+Time Complexity: O(n), Space Complexity: 1.
 
 [Problem 30 Valid Anagram]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem242_ValidAnagram.java)
@@ -24,22 +24,45 @@ Time Complexity:
 [Problem 7 Reverse Integer]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem7_ReverseInteger.java)
 
+Algorithm:
+
+Time Complexity:
+
 [Problem 8 String to Integer]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem8_StringToInteger.java)
+
+Algorithm:
+
+Time Complexity:
 
 [Problem 12 Integer to Roman]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem12_IntegerToRoman.java)
 
+Algorithm:
+
+Time Complexity:
+
 [Problem 13 Roman to Integer]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem13_RomanToInteger.java)
 
+Algorithm:
+
+Time Complexity:
 
 ### Parentheses Problems
 [Problem 20 Valid Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem20_ValidParentheses.java)
 
+Algorithm:
+
+Time Complexity:
+
 [Problem 22 Generate Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem22_GenerateParentheses.java)
+
+Algorithm:
+
+Time Complexity:
 
 Key Point: Could use stack to store '('
 
@@ -57,6 +80,5 @@ Key Point: Use two pointers
 
 
 ### Palindrome Problems
-
 
 
