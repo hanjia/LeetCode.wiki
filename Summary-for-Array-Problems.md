@@ -44,7 +44,11 @@ Algorithm:
 
 Algorithm: 
 
-Key Points: 1) Traverse the array once - Time Complexity (n); 2) Set two pointers - use the second pointer's value to replace the first pointer's value
+Key Points: 
+
+1) Traverse the array once - Time Complexity (n); 
+
+2) Set two pointers - use the second pointer's value to replace the first pointer's value
 
 ### Search Position Problems
 [Problem 33 Search in Rotate Sorted Array]
@@ -56,7 +60,11 @@ Key Points: 1) Traverse the array once - Time Complexity (n); 2) Set two pointer
 [Problem 35 Search Insert Position]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem35_SearchInsertPosition.java)
 
-Key Points: (1) Follow binary search approach; (2) Need to pay special attention to edge cases and duplicates 
+Key Points: 
+
+1) Follow binary search approach; 
+
+2) Need to pay special attention to edge cases and duplicates 
 
 ### Combination Problems
 [Problem 39 Combination Sum]
@@ -65,7 +73,7 @@ Key Points: (1) Follow binary search approach; (2) Need to pay special attention
 [Problem 40 Combination Sum 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem40_CombinationSum2.java)
 
-Key Points: Use backtracking
+Key Points: Use recursion to implement backtracking
 
 ### Permutation Problems
 Problem 46
