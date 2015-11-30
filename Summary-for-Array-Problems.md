@@ -44,7 +44,7 @@ Algorithm:
 
 Algorithm: 
 
-Key Points: 
+#### Key Points: 
 
 1) Traverse the array once - Time Complexity (n); 
 
@@ -60,7 +60,7 @@ Key Points:
 [Problem 35 Search Insert Position]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem35_SearchInsertPosition.java)
 
-Key Points: 
+#### Key Points: 
 
 1) Follow binary search approach; 
 
@@ -73,7 +73,9 @@ Key Points:
 [Problem 40 Combination Sum 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem40_CombinationSum2.java)
 
-Key Points: Use recursion to implement backtracking
+#### Key Points: 
+
+Use recursion to implement backtracking
 
 ### Permutation Problems
 Problem 46
