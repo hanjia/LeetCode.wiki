@@ -13,12 +13,14 @@ Algorithm: Create an array of integer with size as 26 because the string contain
 
 Time Complexity: O(n), Space Complexity: 1.
 
-[Problem 30 Valid Anagram]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem242_ValidAnagram.java)
+[Problem 30 Substring With Concatenation Of All Words]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
 
 Algorithm:
 
 Time Complexity:
+
+
 
 ### Number-String Conversion Problems
 [Problem 7 Reverse Integer]
@@ -80,5 +82,4 @@ Key Point: Use two pointers
 
 
 ### Palindrome Problems
-
 
