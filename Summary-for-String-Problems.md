@@ -18,23 +18,16 @@ Time Complexity: O(n), Space Complexity: 1.
 
 Algorithm: Create a Hash map to store the frequency of each word by traversing the input array of words. 
 
-Time Complexity: O(n3), Space Complexity: O(n).
+Time Complexity: O(n3), Space Complexity: O(m * n).
 
 
 ### Number-String Conversion Problems
-[Problem 7 Reverse Integer]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem7_ReverseInteger.java)
-
-Algorithm:
-
-Time Complexity:
-
-[Problem 8 String to Integer]
+[Problem 8 String to Integer (atoi)]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem8_StringToInteger.java)
 
-Algorithm:
+Algorithm: Multiply the previous result with 10 and plus the current digit. Repeat the calculation from the beginning of the string to the end. Two things to pay attention: 1) Check positive or negative; 2) Use double to store the result, and check whether the result is out of range at the end. 
 
-Time Complexity:
+Time Complexity: O(n), Space Complexity: 1.
 
 [Problem 12 Integer to Roman]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem12_IntegerToRoman.java)
