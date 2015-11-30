@@ -1,12 +1,13 @@
 ### Fixed Sum Problems
 
 [Problem 1 Two Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem1_TwoSum.java)
-#### Algorithm: Use a hash map to store the residual. Time Complexity: O(n), Space Complexity: O(n)
+Algorithm: Use a hash map to store the residual (sum - current value). Time Complexity: O(n), Space Complexity: O(n).
 
 [Problem 15 Three Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem15_3Sum.java)
-#### Algorithm: Time Complexity: O(n), Space Complexity: O(n)
+Algorithm: Sort the array first; Use two pointers: one at the beginning and the other at the end; Move two pointers towards the middle. Time Complexity: O(n2), Space Complexity: O(1).
 
 [Problem 16 Three Sum Closet](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem16_3SumClosest.java)
+Algorithm: Sort the array first; Use two pointers: one at the beginning and the other at the end; Move two pointers towards the middle. Time Complexity: O(n2), Space Complexity: O(1).
 
 [Problem 18 Four Sum]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem18_4Sum.java)
