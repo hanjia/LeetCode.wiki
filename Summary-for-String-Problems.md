@@ -25,7 +25,7 @@ Time Complexity: O(n3), Space Complexity: O(m * n).
 [Problem 8 String to Integer (atoi)]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem8_StringToInteger.java)
 
-Algorithm: Multiply the previous result with 10 and plus the current digit. Repeat the calculation from the beginning of the string to the end. Two things to pay attention: 1) Check positive or negative; 2) Use double to store the result, and check whether the result is out of range at the end. 
+Algorithm: Multiply the previous result with 10 and plus the current digit. Repeat the calculation from the beginning of the string to the end. Two things to pay attention: 1) Check positive or negative; 2) Use double to store the result, and check whether the result is out of range. 
 
 Time Complexity: O(n), Space Complexity: 1.
 
@@ -47,18 +47,18 @@ Time Complexity:
 [Problem 20 Valid Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem20_ValidParentheses.java)
 
-Algorithm:
+Algorithm: Traverse the array and use a stack to store all the opening parentheses (e.g."(", "{", "[") encountered. Every time find a closing parenthesis, we pop up the top element from the stack to check whether it is the corresponding starting parenthesis.
 
-Time Complexity:
+Time Complexity: O(n), Space Complexity: O(n)
+
+
 
 [Problem 22 Generate Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem22_GenerateParentheses.java)
 
-Algorithm:
+Algorithm: Use recursion to implement backtracking
 
-Time Complexity:
-
-Key Point: Could use stack to store '('
+Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
 
 
 
