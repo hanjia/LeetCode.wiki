@@ -73,4 +73,25 @@ Key Point: Use two pointers
 
 
 
-### Palindrome Problems
+### Other Problems
+[Problem 14 Longest Common Prefix]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem14_LongestCommonPrefix.java)
+
+[Problem 9 Largest Number]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem179_LargestNumber.java)
+
+[Problem 7 Letter Combinations Of A Phone Number]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem17_LetterCombinationsOfAPhoneNumber.java)
+
+[Problem 28 Implement StrStr]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem28_ImplementStrStr.java)
+
+[Problem 30 Substring With Concatenation Of All Words]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
+
+[Problem 38 Count And Say]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem38_CountAndSay.java)
+
+[Problem 49 Group Anagrams]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem49_GroupAnagrams.java)
+
