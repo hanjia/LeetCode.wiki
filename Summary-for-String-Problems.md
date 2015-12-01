@@ -47,7 +47,7 @@ Time Complexity:
 [Problem 20 Valid Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem20_ValidParentheses.java)
 
-Algorithm: Traverse the array and use a stack to store all the opening parentheses (e.g."(", "{", "[") encountered. Every time find a closing parenthesis, we pop up the top element from the stack to check whether it is the corresponding starting parenthesis.
+Algorithm: Traverse the array and use a stack to store all the opening parentheses (e.g."(", "{", "[") encountered. Every time find a closing parenthesis, we pop up the top element from the stack to check whether it is the corresponding opening parenthesis.
 
 Time Complexity: O(n), Space Complexity: O(n)
 
@@ -56,7 +56,7 @@ Time Complexity: O(n), Space Complexity: O(n)
 [Problem 22 Generate Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem22_GenerateParentheses.java)
 
-Algorithm: Use recursion to implement backtracking
+Algorithm: Use recursion to implement backtracking. Two base cases: number of opening parentheses is smaller than closing parentheses; both opening and closing parentheses are exhausted.
 
 Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
 
@@ -66,10 +66,18 @@ Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
 [Problem 9 Palindrome Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem9_PalindromeNumber.java)
 
+Algorithm: Rule out the negative case. Simply reverse the string and compare the result with the original string
+
+Time Complexity: O(n): Space Complexity: O(1)
+
+
+
 [Problem 135 Valid Palindrome]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem135_ValidPalindrome.java)
 
-Key Point: Use two pointers
+Algorithm: Rule out the negative case. Simply reverse the string and compare the result with the original string
+
+Time Complexity: O(n): Space Complexity: O(1)
 
 
 
@@ -95,3 +103,9 @@ Key Point: Use two pointers
 [Problem 49 Group Anagrams]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem49_GroupAnagrams.java)
 
+[Problem 6 ZigZag]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem6_ZigZag.java)
+
+Algorithm:  ZigZag Size (A -> F will be one ZigZag) will be (2 * nRows - 2). The first and last row element will be easy: Iterate all the elements and print the elements at (rowNumber + zigzagSize). Rows between first and last rows: Besides elements at (rowNumber + zigzagSize). We also need to fetch elements at rowNumber + zigzagSize * 2 - rowNumber * 2
+
+Time Complexity
