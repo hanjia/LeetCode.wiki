@@ -16,9 +16,9 @@ Time Complexity: O(n), Space Complexity: 1.
 [Problem 30 Substring With Concatenation Of All Words]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
 
-Algorithm: Create a Hash map to store the frequency of each word by traversing the input array of words. 
+Algorithm: Create a Hash map to store the frequency of each word by traversing the input array of words. Need to pay special attention to two cases: duplicates of a matching word ("foofoofoobar"); multiple results in a row ("foobarfoobar")
 
-Time Complexity: O(n3), Space Complexity: O(m * n).
+Time Complexity: O(n ^ 2 /m), Space Complexity: O(m * n).
 
 
 ### Number-String Conversion Problems
