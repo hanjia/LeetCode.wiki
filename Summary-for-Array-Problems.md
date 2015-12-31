@@ -59,6 +59,9 @@ Algorithm:
 [Problem 33 Search in Rotate Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem33_SearchInRotatedSortedArray.java)
 
+[Problem 81 Search in Rotate Sorted Array 2]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem81_SearchInRotateSortedArray2.java)
+
 [Problem 34 Search for A Range]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem34_SearchForARange.java)
 
