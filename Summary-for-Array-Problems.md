@@ -39,6 +39,11 @@ Time Complexity: O(n2), Space Complexity: O(m).
 
 Algorithm: 
 
+[Problem 80 Remove Duplicates From Sorted Array 2]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem80_RemoveDuplicatesFromSortedArray2.java)
+
+Algorithm:
+
 [Problem 27 Remove Element]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
 
