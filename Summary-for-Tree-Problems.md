@@ -9,7 +9,6 @@
 
 Key Point: Use a stack to store the parent nodes
 
-### Pre-Order Traversal
 [Problem 100 Same Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem100_SameTree.java)
 
@@ -26,7 +25,13 @@ Key Point: Use a stack to store the parent nodes
 
 [Problem 226 Invert Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem226_InvertBinaryTree.java)
 
+[Problem 298 Binary Tree Longest Consecutive Sequence](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem298_BinaryTreeLongestConsecutiveSequence.java)
+
 Key Point: backtracking
+
+### Pre-Order Traversal
+[Problem 297 Serialize And Deserialize Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem297_SerializeAndDeserializeBinaryTree.java)
+
 
 ## Breadth First Search
 [Problem 102 Binary Tree Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem102_BinaryTreeLevelOrderTraversal.java)
