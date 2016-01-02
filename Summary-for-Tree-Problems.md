@@ -24,6 +24,7 @@ Key Point: Use a stack to store the parent nodes
 
 [Problem 112 Path Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem112_PathSum.java)
 
+[Problem 226 Invert Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem226_InvertBinaryTree.java)
 
 Key Point: backtracking
 
