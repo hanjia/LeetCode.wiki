@@ -74,18 +74,18 @@ Algorithm:
 
 2) Need to pay special attention to edge cases and duplicates 
 
-### Combination Problems
+### Combination/Permutation Problems
 [Problem 39 Combination Sum]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem39_CombinationSum.java)
 
 [Problem 40 Combination Sum 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem40_CombinationSum2.java)
 
+[Problem 46 Permutation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem46_Permutation.java)
+
+[Problem 47 Permutation 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem47_Permutation2.java)
+
 #### Key Points: 
 
 Use recursion to implement backtracking
 
-### Permutation Problems
-Problem 46
-
-Problem 47
