@@ -40,10 +40,15 @@ Key Point: backtracking
 
 [Problem 107 Binary Tree Level Order Traversal 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem107_BinaryTreeLevelOrderTraversal2.java)
 
-## Tree Conversion
+## Tree Conversion/Construction
 [Problem 108 Convert Sorted Array Into Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem108_ConvertSortedArrayIntoBinarySearchTree.java)
 
 [Problem 109 Convert Sorted List Into Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem109_ConverSortedListIntoBinarySearchTree.java)
+
+[Problem 105 Construct Binary Tree From Preorder And Inorder Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem105_ConstructBinaryTreeFromPreorderAndInorderTraversal.java)
+
+[Problem 106 Construct Binary Tree From Inorder And Postorder Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem106_ConstructBinaryTreeFromInorderAndPostorderTraversal.java)
+
 
 ## Lowest Common Ancestor
 [Problem 235 Lowest Common Ancestor Of A Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem235_LowestCommonAncestorOfABinarySearchTree.java)
