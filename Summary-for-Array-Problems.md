@@ -96,8 +96,3 @@ Algorithm:
 #### Key Points: 
 
 Use recursion to implement backtracking
-
-### DFS
-[Problem 79 Word Search](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem79_WordSearch.java)
-
-[Problem 89 Gray Code](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem89_GrayCode.java)
