@@ -85,6 +85,14 @@ Algorithm:
 
 [Problem 47 Permutation 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem47_Permutation2.java)
 
+[Problem 77 Combinations](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem77_Combinations.java)
+
+[Problem 78 Subsets](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem78_Subsets.java)
+
+
+[Problem 90 Subsets 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem90_Subsets2.java)
+
+
 #### Key Points: 
 
 Use recursion to implement backtracking
