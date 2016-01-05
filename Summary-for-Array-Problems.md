@@ -33,6 +33,7 @@ Time Complexity: O(n2), Space Complexity: O(m).
 
 3) Set two pointers - one at the start and the other at the end 
 
+
 ***
 ### In-place Removal Problems
 [Problem 26 Remove Duplicates From Sorted Array]
@@ -58,6 +59,8 @@ Algorithm: Use two points - One is to store the end of the result and starts fro
 
 2) Set two pointers - use the second pointer's value to replace the first pointer's value
 
+
+***
 ### Search Position Problems
 [Problem 33 Search in Rotate Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem33_SearchInRotatedSortedArray.java)
@@ -77,6 +80,8 @@ Algorithm: Use two points - One is to store the end of the result and starts fro
 
 2) Need to pay special attention to edge cases and duplicates 
 
+
+***
 ### Combination/Permutation Problems
 [Problem 39 Combination Sum]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem39_CombinationSum.java)
