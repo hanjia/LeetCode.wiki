@@ -61,6 +61,8 @@
 
 ***
 ### Combination/Permutation Problems
+[Problem 77 Combinations](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem77_Combinations.java)
+
 [Problem 39 Combination Sum]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem39_CombinationSum.java)
 
@@ -70,8 +72,6 @@
 [Problem 46 Permutation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem46_Permutation.java)
 
 [Problem 47 Permutation 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem47_Permutation2.java)
-
-[Problem 77 Combinations](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem77_Combinations.java)
 
 [Problem 78 Subsets](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem78_Subsets.java)
 
