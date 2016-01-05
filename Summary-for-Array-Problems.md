@@ -34,7 +34,9 @@
 
 1) Traverse the array once - Time Complexity (n); 
 
-2) Set two pointers - use the second pointer's value to replace the first pointer's value
+2) Use two pointers  - One for tracking the result and the other to traverse the array
+
+3) Replace the first pointer's value with the second pointer's value
 
 
 ***
