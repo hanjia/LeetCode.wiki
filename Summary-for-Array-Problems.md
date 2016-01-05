@@ -3,28 +3,13 @@
 
 [Problem 1 Two Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem1_TwoSum.java)
 
-Algorithm: Use a hash map to store the residual (sum - current value). 
-
-Time Complexity: O(n), Space Complexity: O(n).
-
 [Problem 15 Three Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem15_3Sum.java)
 
-Algorithm: Sort the array first; Use two pointers: one at the beginning and the other at the end; Move two pointers towards the middle. 
-
-Time Complexity: O(n2), Space Complexity: O(1).
-
 [Problem 16 Three Sum Closet](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem16_3SumClosest.java)
-
-Algorithm: Sort the array first; Use two pointers: one at the beginning and the other at the end; Move two pointers towards the middle. 
-
-Time Complexity: O(n2), Space Complexity: O(1).
 
 [Problem 18 Four Sum]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem18_4Sum.java)
 
-Algorithm: Use a dictionary to store pairs with the same sum; Traverse the array to fill up the dictionary; Traverse the dictionary values and put matching pairs into a set. 
-
-Time Complexity: O(n2), Space Complexity: O(m).
 
 #### Key Points: 
 1) Sort the array if necessary; 
@@ -39,19 +24,11 @@ Time Complexity: O(n2), Space Complexity: O(m).
 [Problem 26 Remove Duplicates From Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem26_RemoveDuplicatesFromSortedArray.java)
 
-Algorithm: Use two points - One is to store the end of the result and starts from the first element; The other is to simply traverse the array and starts from the second element. If two values are different, move first pointer one step forward and change its value to the value of the second pointer.
-
 [Problem 80 Remove Duplicates From Sorted Array 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem80_RemoveDuplicatesFromSortedArray2.java)
 
-Algorithm: Use two points - One is to store the end of the result and starts from the second element ; The other is to simply traverse the array and starts from the third element. If the value of the element prior to the first pointer and of the second pointer are different, move the first pointer one step forward and change its value to the value of the second pointer.
-
-
 [Problem 27 Remove Element]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
-
-Algorithm: Use two points - One is to store the end of the result and starts from the first element; The other is to simply traverse the array and starts from the first element. If specified value and the value of the second pointer are different, change the value of the first pointer to the second pointer and move the first pointer one step forward.
-
 
 #### Key Points: 
 
@@ -78,8 +55,7 @@ Algorithm: Use two points - One is to store the end of the result and starts fro
 
 1) Follow binary search approach; 
 
-2) Need to pay special attention to edge cases and duplicates 
-
+2) Pay special attention to edge cases and duplicates when picking the half for the next round.
 
 ***
 ### Combination/Permutation Problems
