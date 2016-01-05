@@ -1,3 +1,4 @@
+***
 ### Fixed Sum Problems
 
 [Problem 1 Two Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem1_TwoSum.java)
@@ -32,7 +33,7 @@ Time Complexity: O(n2), Space Complexity: O(m).
 
 3) Set two pointers - one at the start and the other at the end 
 
-
+***
 ### In-place Removal Problems
 [Problem 26 Remove Duplicates From Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem26_RemoveDuplicatesFromSortedArray.java)
