@@ -37,17 +37,19 @@ Time Complexity: O(n2), Space Complexity: O(m).
 [Problem 26 Remove Duplicates From Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem26_RemoveDuplicatesFromSortedArray.java)
 
-Algorithm: 
+Algorithm: Algorithm: Use two points: One is to store the end of the result and starts from the first element; The other is to simply traverse the array and starts from the second element. If two values are different, move first pointer one step forward and change its value to the value of the second pointer.
 
 [Problem 80 Remove Duplicates From Sorted Array 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem80_RemoveDuplicatesFromSortedArray2.java)
 
-Algorithm:
+Algorithm: Use two points: One is to store the end of the result and starts from the second element ; The other is to simply traverse the array and starts from the third element. If the value of the element prior to the first pointer and of the second pointer are different, move the first pointer one step forward and change its value to the value of the second pointer.
+
 
 [Problem 27 Remove Element]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
 
-Algorithm: 
+Algorithm: Use two points: One is to store the end of the result and starts from the first element; The other is to simply traverse the array and starts from the first element. If specified value and the value of the second pointer are different, change the value of the first pointer to the second pointer and move the first pointer one step forward.
+
 
 #### Key Points: 
 
