@@ -14,3 +14,17 @@
 
 Key Points:
 ![Swap Node](https://github.com/hanjia/LeetCode/blob/master/LinkedListNodeSwap.png)
+
+### Remove Element
+[Problem 19 Remove Nth Node From End Of Linked List]()
+
+[Problem 203 Remove Elements From Linked List]()
+
+[Problem 82 Remove Duplicates From Linked List]()
+
+[Problem 83 Remove Duplicates From Linked List]()
+
+### Reverse Linked List
+[Problem 206 Reverse Linked List]()
+
+[Problem 92 Reverse Linked List 2]()
