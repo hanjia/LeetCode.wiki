@@ -30,6 +30,8 @@ Key Point: Use a stack to store the parent nodes
 Key Point: backtracking
 
 ### Pre-Order Traversal
+[Problem 144 Binary Tree Pre Order Traversal]()
+
 [Problem 297 Serialize And Deserialize Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem297_SerializeAndDeserializeBinaryTree.java)
 
 
