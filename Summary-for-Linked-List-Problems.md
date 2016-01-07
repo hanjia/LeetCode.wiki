@@ -26,7 +26,7 @@
 [Problem 83 Remove Duplicates From Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem83_RemoveDuplicatesFromSortedList.java)
 
 
-## Reverse Linked List
+## Reverse/Rotate/Partition Linked List
 [Problem 206 Reverse Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem206_ReverseLinkedList.java)
 
 [Problem 92 Reverse Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem92_ReverseLinkedList2.java)
