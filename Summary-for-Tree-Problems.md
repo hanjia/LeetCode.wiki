@@ -42,7 +42,7 @@
 
 [Problem 107 Binary Tree Level Order Traversal 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem107_BinaryTreeLevelOrderTraversal2.java)
 
-***
+
 ## Tree Conversion/Construction
 [Problem 108 Convert Sorted Array Into Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem108_ConvertSortedArrayIntoBinarySearchTree.java)
 
