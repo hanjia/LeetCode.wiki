@@ -1,4 +1,3 @@
-***
 ## Depth First Search
 
 ### In-Order Traversal
@@ -35,7 +34,7 @@
 
 [Problem 297 Serialize And Deserialize Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem297_SerializeAndDeserializeBinaryTree.java)
 
-***
+
 ## Breadth First Search
 [Problem 102 Binary Tree Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem102_BinaryTreeLevelOrderTraversal.java)
 
@@ -57,7 +56,7 @@
 
 [Problem 95 Unique Binary Search Trees 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem95_UniqueBinarySearchTrees2.java)
 
-***
+
 ## Lowest Common Ancestor
 [Problem 235 Lowest Common Ancestor Of A Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem235_LowestCommonAncestorOfABinarySearchTree.java)
 
