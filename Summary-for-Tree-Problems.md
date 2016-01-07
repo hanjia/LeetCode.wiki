@@ -51,6 +51,9 @@ Key Point: backtracking
 
 [Problem 106 Construct Binary Tree From Inorder And Postorder Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem106_ConstructBinaryTreeFromInorderAndPostorderTraversal.java)
 
+[Problem 96 Unique Binary Search Trees](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem96_UniqueBinarySearchTrees.java)
+
+[Problem 95 Unique Binary Search Trees 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem95_UniqueBinarySearchTrees2.java)
 
 ## Lowest Common Ancestor
 [Problem 235 Lowest Common Ancestor Of A Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem235_LowestCommonAncestorOfABinarySearchTree.java)
