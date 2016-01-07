@@ -31,6 +31,10 @@
 
 [Problem 92 Reverse Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem92_ReverseLinkedList2.java)
 
+[Problem 61 Rotate Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem61_RotateList.java)
+
+[Problem 86 Partition Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem86_PartitionList.java)
+
 
 ## Linked List With Cycle
 [Problem 141 Linked List Cycle](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem141_LinkedListCycle.java)
