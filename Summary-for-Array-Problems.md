@@ -1,4 +1,3 @@
-***
 ## Fixed Sum Problems
 
 [Problem 1 Two Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem1_TwoSum.java)
@@ -19,7 +18,6 @@
 3) Set two pointers - one at the start and the other at the end 
 
 
-***
 ## In-place Removal Problems
 [Problem 26 Remove Duplicates From Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem26_RemoveDuplicatesFromSortedArray.java)
@@ -39,7 +37,6 @@
 3) Replace the first pointer's value with the second pointer's value
 
 
-***
 ## Search Position Problems
 [Problem 33 Search in Rotate Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem33_SearchInRotatedSortedArray.java)
@@ -59,7 +56,7 @@
 
 2) Pay special attention to edge cases and duplicates when picking the half for the next round.
 
-***
+
 ## Combination/Permutation Problems
 [Problem 77 Combinations](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem77_Combinations.java)
 
