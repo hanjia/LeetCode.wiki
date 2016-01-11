@@ -21,9 +21,9 @@
 
 [Problem 203 Remove Elements From Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem203_RemoveLinkedListElements.java)
 
-[Problem 82 Remove Duplicates From Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem82_RemoveDuplicatesFromSortedList2.java)
-
 [Problem 83 Remove Duplicates From Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem83_RemoveDuplicatesFromSortedList.java)
+
+[Problem 82 Remove Duplicates From Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem82_RemoveDuplicatesFromSortedList2.java)
 
 
 ## Reverse/Rotate/Partition Linked List
