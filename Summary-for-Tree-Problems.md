@@ -36,6 +36,8 @@
 
 [Problem 297 Serialize And Deserialize Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem297_SerializeAndDeserializeBinaryTree.java)
 
+[Problem 114 Flatten Binary Tree To Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem114_FlattenBinaryTreeToLinkedList.java)
+
 
 ## Breadth First Search
 [Problem 102 Binary Tree Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem102_BinaryTreeLevelOrderTraversal.java)
