@@ -1,4 +1,17 @@
 ## Find Extreme Solutions
+[Problem 72 Edit Distance]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem72_EditDistance.java)
+
+This is a typical Dynamic Programming problem. The detail about the algorithm can be found in the book "Algorithms" Chapter 6.3 (by S. Dasgupta, C.H. Papadimitriou, and U.V. Vazirani).
+
+#### Key Points: 
+
+1) The key for DP is to find a way to decompose the problem so that we can write out a formula to expresses it in subproblems. This may require some experimentation.
+
+3) Fill out a table of solution with a bottom-up manner. (Iteratively)
+
+4) No recursion! The complexity will be extremely bad and usually exponential time! Because DP is to reduce the problem only slightly smaller (Divide-and-conquer can make the problem substantially smaller). Also, in a recursive implementation, DP will try to solve the same subproblems repeatedly.
+
 [Problem 5 Longest Palindromic String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem5_LongestPalindromicString.java)
 
@@ -11,9 +24,6 @@
 [Problem 53 Minimum Path Sum]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem64_MinimumPathSum.java)
 
-#### Key Points:
-
-## Find All Solutions
 [Problem 62 Unique Paths]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem62_UniquePaths.java)
 
@@ -25,5 +35,3 @@
 
 [Problem 91 Decode Ways]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem91_DecodeWays.java)
-
-#### Key Points:
