@@ -8,9 +8,9 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 
 1) The key for DP is to find a way to decompose the problem so that we can write out a formula to expresses it in subproblems. This may require some experimentation.
 
-3) Fill out a table of solution with a bottom-up manner. (Iteratively)
+2) Fill out a table of solution with a bottom-up manner. (Iteratively)
 
-4) No recursion! The complexity will be extremely bad and usually exponential time! Because DP is to reduce the problem only slightly smaller (Divide-and-conquer can make the problem substantially smaller). Also, in a recursive implementation, DP will try to solve the same subproblems repeatedly.
+3) No recursion! The complexity will be extremely bad and usually exponential time! Because DP is to reduce the problem only slightly smaller (Divide-and-conquer can make the problem substantially smaller). Also, in a recursive implementation, DP will try to solve the same subproblems repeatedly.
 
 [Problem 5 Longest Palindromic String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem5_LongestPalindromicString.java)
