@@ -2,7 +2,7 @@
 [Problem 72 Edit Distance]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem72_EditDistance.java)
 
-This is a typical Dynamic Programming problem. The detail about the algorithm can be found in the book "Algorithms" Chapter 6.3 (by S. Dasgupta, C.H. Papadimitriou, and U.V. Vazirani).
+This is a classical Dynamic Programming problem. The detail about the algorithm can be found in the book "Algorithms" Chapter 6.3 (by S. Dasgupta, C.H. Papadimitriou, and U.V. Vazirani).
 
 #### Key Points: 
 
