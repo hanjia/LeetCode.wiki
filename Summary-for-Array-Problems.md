@@ -34,14 +34,14 @@
 
 2) Use two pointers  - One to track the result rear and the other to traverse the array
 
-3) Replace the first pointer's value with the second pointer's value
+3) Swap the first and second pointer's value
 
 
 ## Search Position Problems
-[Problem 33 Search in Rotate Sorted Array]
+[Problem 33 Search in Rotated Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem33_SearchInRotatedSortedArray.java)
 
-[Problem 81 Search in Rotate Sorted Array 2]
+[Problem 81 Search in Rotated Sorted Array 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem81_SearchInRotateSortedArray2.java)
 
 [Problem 34 Search for A Range]
