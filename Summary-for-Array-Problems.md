@@ -54,7 +54,7 @@
 
 1) Follow binary search approach; 
 
-2) Pay special attention to edge cases and duplicates when picking the half for the next round.
+2) Pay special attention to edge cases and duplicates when determining the half for the next round.
 
 
 ## Combination/Permutation Problems
