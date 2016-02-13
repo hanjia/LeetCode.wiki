@@ -28,6 +28,8 @@
 [Problem 27 Remove Element]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
 
+[Problem 283 Move Zeroes]()
+
 #### Key Points: 
 
 1) Traverse the array once - Time Complexity (n); 
@@ -83,5 +85,11 @@ Use recursion to implement backtracking
 
 ## Intuitive Questions 
 [Problem 66 Plus One]()
+Iteration 
+
+[Problem 278 First Bad Version]()
+Binary Search
+
+
 
 
