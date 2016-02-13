@@ -32,7 +32,7 @@
 
 1) Traverse the array once - Time Complexity (n); 
 
-2) Use two pointers  - One for tracking the result and the other to traverse the array
+2) Use two pointers  - One to track the result rear and the other to traverse the array
 
 3) Replace the first pointer's value with the second pointer's value
 
