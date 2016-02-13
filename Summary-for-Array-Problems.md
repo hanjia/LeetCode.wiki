@@ -85,10 +85,14 @@ Use recursion to implement backtracking
 
 ## Intuitive Questions 
 [Problem 66 Plus One]()
+
 Iteration 
 
 [Problem 278 First Bad Version]()
+
 Binary Search
+
+[Problem 55 Jump Game]()
 
 
 
