@@ -84,7 +84,7 @@ Use recursion to implement backtracking
 
 
 ## Intuitive Questions 
-[Problem 66 Plus One]()
+[Problem 66 Plus One](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem66_PlusOne.java)
 
 Iteration 
 
@@ -92,8 +92,14 @@ Iteration
 
 Binary Search
 
-[Problem 55 Jump Game]()
+[Problem 55 Jump Game](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem55_JumpGame.java)
 
+Use a variable to track max
 
+[Problem 11 Container With Most Water](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem11_ContainerWithMostWater.java)
+
+Two Pointers
+
+[]
 
 
