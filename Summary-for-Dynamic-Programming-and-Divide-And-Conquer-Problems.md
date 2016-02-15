@@ -1,7 +1,7 @@
 # Dynamic Programming
 ## Find Extreme Solutions
 [Problem 72 Edit Distance]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem72_EditDistance.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem72_EditDistance.java)
 
 This is a classical Dynamic Programming problem. The detail about the algorithm can be found in the book "Algorithms" Chapter 6.3 (by S. Dasgupta, C.H. Papadimitriou, and U.V. Vazirani).
 
@@ -14,27 +14,29 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 3) No recursion! The complexity will be extremely bad and usually exponential time! Because DP is to reduce the problem only slightly smaller (Divide-and-conquer can make the problem substantially smaller). Also, in a recursive implementation, DP will try to solve the same subproblems repeatedly.
 
 [Problem 5 Longest Palindromic String]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem5_LongestPalindromicString.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem5_LongestPalindromicString.java)
 
 [Problem 32 Longest Validate Parentheses]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem32_LongestValidParentheses.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem32_LongestValidParentheses.java)
 
-[Problem 53 Maximum Subarray]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem53_MaximumSubarray.java)
-
-[Problem 53 Minimum Path Sum]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem64_MinimumPathSum.java)
+[Problem 64 Minimum Path Sum]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem64_MinimumPathSum.java)
 
 [Problem 62 Unique Paths]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem62_UniquePaths.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem62_UniquePaths.java)
 
 [Problem 63 Unique Paths 2]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem63_UniquePaths2.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem63_UniquePaths2.java)
 
 [Problem 70 Climbing Stairs]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem70_ClimbingStairs.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem70_ClimbingStairs.java)
 
 [Problem 91 Decode Ways]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem91_DecodeWays.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem91_DecodeWays.java)
 
 # Divide And Conquer
+[Problem 218 The Skyline Problem]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem218_SkylineProblem.java)
+
+[Problem 53 Maximum Subarray]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem53_MaximumSubarray.java)
