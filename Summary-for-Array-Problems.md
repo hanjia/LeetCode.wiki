@@ -78,9 +78,18 @@
 [Problem 90 Subsets 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem90_Subsets2.java)
 
 
+[Problem 79 Word Search]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem79_WordSearch.java)
+
+
 #### Key Points: 
 
 Use recursion to implement backtracking
+
+
+## Special Algorithms
+
+[Problem 4 Median Of Two Sorted Array](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem4_MedianOfTwoSortedArray.java)
 
 
 ## Intuitive Questions 
@@ -101,5 +110,4 @@ Use a variable to track max
 Two Pointers
 
 []
-
 
