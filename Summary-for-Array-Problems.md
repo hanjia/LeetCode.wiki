@@ -1,4 +1,4 @@
-27 problems in total
+29 problems in total
 
 ## Fixed Sum Problems
 
@@ -122,3 +122,5 @@ Two Pointers
 [Problem 179 Largest Number](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem179_LargestNumber.java)
 
 Use a comparator for array
+
+[Problem 89 Grey Code](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem89_GrayCode.java)
