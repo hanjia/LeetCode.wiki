@@ -97,7 +97,7 @@ Use recursion to implement backtracking
 
 
 
-## Intuitive Questions 
+## Other Questions 
 [Problem 66 Plus One](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem66_PlusOne.java)
 
 Iteration 
@@ -119,3 +119,6 @@ Two Pointers
 
 [Problem 31 Next Permutation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem31_NextPermutation.java)
 
+[Problem 179 Largest Number](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem179_LargestNumber.java)
+
+Use a comparator for array
