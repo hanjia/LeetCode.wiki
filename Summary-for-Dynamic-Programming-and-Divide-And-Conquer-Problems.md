@@ -1,3 +1,4 @@
+# Dynamic Programming
 ## Find Extreme Solutions
 [Problem 72 Edit Distance]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem72_EditDistance.java)
@@ -35,3 +36,5 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 
 [Problem 91 Decode Ways]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem91_DecodeWays.java)
+
+# Divide And Conquer
