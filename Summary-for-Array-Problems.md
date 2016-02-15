@@ -87,9 +87,12 @@
 Use recursion to implement backtracking
 
 
-## Special Algorithms
+## Two-Array Problems
 
 [Problem 4 Median Of Two Sorted Array](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem4_MedianOfTwoSortedArray.java)
+
+[Problem 88 Merge Two Sorted Array](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem88_MergeTwoSortedArray.java)
+
 
 
 ## Intuitive Questions 
@@ -97,7 +100,7 @@ Use recursion to implement backtracking
 
 Iteration 
 
-[Problem 278 First Bad Version]()
+[Problem 278 First Bad Version](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem278_FirstBadVersion.java)
 
 Binary Search
 
@@ -109,5 +112,7 @@ Use a variable to track max
 
 Two Pointers
 
-[]
+[Problem 280 Wiggle Sort]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem280_WiggleSort.java)
+
 
