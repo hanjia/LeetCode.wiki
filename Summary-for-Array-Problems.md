@@ -1,3 +1,5 @@
+27 problems in total
+
 ## Fixed Sum Problems
 
 [Problem 1 Two Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem1_TwoSum.java)
