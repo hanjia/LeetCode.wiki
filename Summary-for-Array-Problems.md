@@ -1,4 +1,4 @@
-30 problems in total
+32 problems in total
 
 ## Fixed Sum Problems
 
