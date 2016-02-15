@@ -1,4 +1,4 @@
-29 problems in total
+30 problems in total
 
 ## Fixed Sum Problems
 
@@ -124,3 +124,8 @@ Two Pointers
 Use a comparator for array
 
 [Problem 89 Grey Code](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem89_GrayCode.java)
+
+[Problem 75 Sort Colors](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem75_SortColors.java)
+
+[Problem 189 Rotate Array]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem75_SortColors.java)
