@@ -117,4 +117,5 @@ Two Pointers
 [Problem 280 Wiggle Sort]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem280_WiggleSort.java)
 
+[Problem 31 Next Permutation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem31_NextPermutation.java)
 
