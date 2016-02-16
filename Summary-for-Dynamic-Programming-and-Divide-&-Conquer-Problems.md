@@ -50,7 +50,7 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 [Problem 198 House Robber](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem198_HouseRobber.java)
 
 
-## Divide And Conquer
+## Divide & Conquer
 [Problem 218 The Skyline Problem]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem218_SkylineProblem.java)
 
