@@ -1,5 +1,16 @@
-# Dynamic Programming
-## Find Extreme Solutions
+## Dynamic Programming
+
+
+[Problem 5 Longest Palindromic String]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem5_LongestPalindromicString.java)
+
+[Problem 32 Longest Validate Parentheses]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem32_LongestValidParentheses.java)
+
+[Problem 64 Minimum Path Sum]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem64_MinimumPathSum.java)
+
+### Find Extremes
 [Problem 72 Edit Distance]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem72_EditDistance.java)
 
@@ -13,21 +24,6 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 
 3) No recursion! The complexity will be extremely bad and usually exponential time! Because DP is to reduce the problem only slightly smaller (Divide-and-conquer can make the problem substantially smaller). Also, in a recursive implementation, DP will try to solve the same subproblems repeatedly.
 
-[Problem 5 Longest Palindromic String]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem5_LongestPalindromicString.java)
-
-[Problem 32 Longest Validate Parentheses]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem32_LongestValidParentheses.java)
-
-[Problem 64 Minimum Path Sum]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem64_MinimumPathSum.java)
-
-[Problem 62 Unique Paths]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem62_UniquePaths.java)
-
-[Problem 63 Unique Paths 2]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem63_UniquePaths2.java)
-
 [Problem 70 Climbing Stairs]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem70_ClimbingStairs.java)
 
@@ -39,6 +35,12 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 
 [Problem 198 House Robber](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem198_HouseRobber.java)
 
+[Problem 62 Unique Paths]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem62_UniquePaths.java)
+
+[Problem 63 Unique Paths 2]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem63_UniquePaths2.java)
+
 [Problem 303 Range Sum Query Immutable]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem303_RangeSumQueryImmutable.java)
 
@@ -46,7 +48,7 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem304_RangeSumQuery2DImmutable.java)
 
 
-# Divide And Conquer
+## Divide And Conquer
 [Problem 218 The Skyline Problem]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem218_SkylineProblem.java)
 
