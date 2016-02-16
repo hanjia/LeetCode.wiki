@@ -22,6 +22,7 @@ Algorithm: Create a Hash map to store the frequency of each word by traversing t
 
 Time Complexity: O(n ^ 2 /m), Space Complexity: O(m * n).
 
+[Problem 288 Unique Word Abbreviation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem288_UniqueWordAbbreviation.java)
 
 ### Number-String Conversion Problems
 [Problem 8 String to Integer (atoi)]
@@ -112,3 +113,5 @@ Algorithm:  ZigZag size (A -> F will be one ZigZag) will be (2 * nRows - 2). The
 
 [Problem 10 Regular Expression Matching](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem10_RegularExpressionMatching.java)
 
+
+[Problem One Edit Distance](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem161_OneEditDistance.java)
