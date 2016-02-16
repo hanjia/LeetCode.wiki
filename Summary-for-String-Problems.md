@@ -22,7 +22,14 @@ Algorithm: Create a Hash map to store the frequency of each word by traversing t
 
 Time Complexity: O(n ^ 2 /m), Space Complexity: O(m * n).
 
+
+[Problem 30 Substring With Concatenation Of All Words]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
+
+
 [Problem 288 Unique Word Abbreviation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem288_UniqueWordAbbreviation.java)
+
+
 
 ### Number-String Conversion Problems
 [Problem 8 String to Integer (atoi)]
@@ -83,8 +90,13 @@ Algorithm: Rule out the negative case. Simply reverse the string and compare the
 Time Complexity: O(n): Space Complexity: O(1)
 
 
-### Backtracking
+### Backtracking Related Problems
 [Problem 93 Restore IP Addresses](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem93_RestoreIPAddresses.java)
+
+[Problem 17 Letter Combinations Of A Phone Number]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem17_LetterCombinationsOfAPhoneNumber.java)
+
+
 
 ### Other Problems
 [Problem 14 Longest Common Prefix]
@@ -93,14 +105,8 @@ Time Complexity: O(n): Space Complexity: O(1)
 [Problem 9 Largest Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem179_LargestNumber.java)
 
-[Problem 7 Letter Combinations Of A Phone Number]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem17_LetterCombinationsOfAPhoneNumber.java)
-
 [Problem 28 Implement StrStr]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem28_ImplementStrStr.java)
-
-[Problem 30 Substring With Concatenation Of All Words]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
 
 [Problem 38 Count And Say]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem38_CountAndSay.java)
