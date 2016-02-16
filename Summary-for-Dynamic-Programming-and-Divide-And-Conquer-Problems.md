@@ -24,16 +24,6 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 
 3) No recursion! The complexity will be extremely bad and usually exponential time! Because DP is to reduce the problem only slightly smaller (Divide-and-conquer can make the problem substantially smaller). Also, in a recursive implementation, DP will try to solve the same subproblems repeatedly.
 
-[Problem 70 Climbing Stairs]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem70_ClimbingStairs.java)
-
-[Problem 91 Decode Ways]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem91_DecodeWays.java)
-
-[Problem 102 Triangle]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem120_Triangle.java)
-
-[Problem 198 House Robber](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem198_HouseRobber.java)
 
 [Problem 62 Unique Paths]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem62_UniquePaths.java)
@@ -46,6 +36,17 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 
 [Problem 304 Range Sum Query 2D Immutable]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem304_RangeSumQuery2DImmutable.java)
+
+[Problem 70 Climbing Stairs]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem70_ClimbingStairs.java)
+
+[Problem 91 Decode Ways]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem91_DecodeWays.java)
+
+[Problem 102 Triangle]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem120_Triangle.java)
+
+[Problem 198 House Robber](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem198_HouseRobber.java)
 
 
 ## Divide And Conquer
