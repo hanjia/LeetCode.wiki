@@ -6,9 +6,9 @@ Welcome to Han's LeetCode wiki!
 
 [Linked List Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Linked-List-Problems)
 
-[Matrix Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Matrix-Problems)
-
 [Math Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Math-Problems)
+
+[Matrix Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Matrix-Problems)
 
 [Stack Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Stack-Problems)
 
