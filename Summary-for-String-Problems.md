@@ -83,6 +83,8 @@ Algorithm: Rule out the negative case. Simply reverse the string and compare the
 Time Complexity: O(n): Space Complexity: O(1)
 
 
+### Backtracking
+[Problem 93 Restore IP Addresses](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem93_RestoreIPAddresses.java)
 
 ### Other Problems
 [Problem 14 Longest Common Prefix]
@@ -111,7 +113,6 @@ Time Complexity: O(n): Space Complexity: O(1)
 
 Algorithm:  ZigZag size (A -> F will be one ZigZag) will be (2 * nRows - 2). The first and last row element will be easy: Iterate all the elements and print the elements at (rowNumber + zigzagSize). Rows between first and last rows: Besides elements at (rowNumber + zigzagSize). We also need to fetch elements at rowNumber + zigzagSize * 2 - rowNumber * 2
 
-[Problem 10 Regular Expression Matching](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dynamicprogramming/Problem10_RegularExpressionMatching.java)
+[Problem 10 Regular Expression Matching](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem10_RegularExpressionMatching.java)
 
-
-[Problem One Edit Distance](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem161_OneEditDistance.java)
+[Problem 161 One Edit Distance](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem161_OneEditDistance.java)
