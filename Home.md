@@ -10,4 +10,6 @@ Welcome to Han's LeetCode wiki!
 
 [Matrix Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Matrix-Problems)
 
+[Math Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Math-Problems)
+
 [Dynamic Programming & Divide-And-Conquer Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Dynamic-Programming-and-Divide-And-Conquer-Problems)
