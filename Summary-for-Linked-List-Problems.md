@@ -17,7 +17,7 @@
 ![Swap Node](https://github.com/hanjia/LeetCode/blob/master/LinkedListNodeSwap.png)
 
 
-## Remove Element
+## Remove Element Problems
 [Problem 19 Remove Nth Node From End Of Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem19_RemoveNthNodeFromEndOfList.java)
 
 [Problem 203 Remove Elements From Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem203_RemoveLinkedListElements.java)
@@ -27,7 +27,7 @@
 [Problem 82 Remove Duplicates From Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem82_RemoveDuplicatesFromSortedList2.java)
 
 
-## Reverse/Rotate/Partition Linked List
+## Reverse/Rotate/Partition Linked List Problems
 [Problem 206 Reverse Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem206_ReverseLinkedList.java)
 
 [Problem 92 Reverse Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem92_ReverseLinkedList2.java)
@@ -37,7 +37,16 @@
 [Problem 86 Partition Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem86_PartitionList.java)
 
 
-## Linked List With Cycle
+## Linked List With Cycle Problems
 [Problem 141 Linked List Cycle](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem141_LinkedListCycle.java)
 
 [Problem 142 Linked List Cycle 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem142_LinkedListCycle2.java)
+
+
+## Other Problems
+[Problem 2 Add Two Numbers](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem2_AddTwoNumber.java)
+
+[Problem 146 LRU Cache](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem146_LRUCache.java)
+
+[Problem 160 Intersection Of Two Linked Lists](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem160_IntersectionOfTwoLinkedLists.java)
+
