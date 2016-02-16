@@ -1,3 +1,5 @@
+19 problems in total
+
 ### HashTable Related Problems
 [Problem 3 Find Longest Sub String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem3_LongestSubstring.java)
