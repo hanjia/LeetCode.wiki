@@ -1,4 +1,6 @@
 7 problems in total
+
+
 [Problem 36 Validate Sudoku]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem36_ValidateSudoku.java)
 
