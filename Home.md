@@ -12,4 +12,6 @@ Welcome to Han's LeetCode wiki!
 
 [Math Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Math-Problems)
 
+[Stack Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Stack-Problems)
+
 [Dynamic Programming & Divide-And-Conquer Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Dynamic-Programming-and-Divide-And-Conquer-Problems)
