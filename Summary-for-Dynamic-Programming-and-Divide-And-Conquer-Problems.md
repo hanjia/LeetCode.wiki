@@ -1,6 +1,6 @@
 ## Dynamic Programming
 
-
+### Find Extreme Problems
 [Problem 5 Longest Palindromic String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem5_LongestPalindromicString.java)
 
@@ -10,7 +10,7 @@
 [Problem 64 Minimum Path Sum]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem64_MinimumPathSum.java)
 
-### Find Extremes
+### Other Problems
 [Problem 72 Edit Distance]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem72_EditDistance.java)
 
