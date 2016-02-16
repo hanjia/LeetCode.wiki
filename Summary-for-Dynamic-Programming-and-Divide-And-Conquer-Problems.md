@@ -1,5 +1,6 @@
-## Dynamic Programming
+14 problems in total
 
+## Dynamic Programming
 ### Find Extreme Problems
 [Problem 5 Longest Palindromic String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem5_LongestPalindromicString.java)
