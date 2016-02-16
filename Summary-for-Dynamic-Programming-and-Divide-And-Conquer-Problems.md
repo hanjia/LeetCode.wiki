@@ -34,6 +34,18 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 [Problem 91 Decode Ways]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem91_DecodeWays.java)
 
+[Problem 102 Triangle]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem120_Triangle.java)
+
+[Problem 198 House Robber](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem198_HouseRobber.java)
+
+[Problem 303 Range Sum Query Immutable]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem303_RangeSumQueryImmutable.java)
+
+[Problem 304 Range Sum Query 2D Immutable]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem304_RangeSumQuery2DImmutable.java)
+
+
 # Divide And Conquer
 [Problem 218 The Skyline Problem]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem218_SkylineProblem.java)
