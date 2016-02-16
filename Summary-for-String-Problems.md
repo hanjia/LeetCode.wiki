@@ -1,4 +1,4 @@
-21 problems in total
+22 problems in total
 
 ### HashTable Related Problems
 [Problem 3 Find Longest Sub String]
