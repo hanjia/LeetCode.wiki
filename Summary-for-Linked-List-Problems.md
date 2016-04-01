@@ -15,6 +15,10 @@
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem25_ReverseNodesInKGroup.java)
 
 #### Key Points:
+1) Attach a dummy node to the list
+
+2) Use one pointer to track previous node and another one to track end node
+
 ![Swap Node](https://github.com/hanjia/LeetCode/blob/master/LinkedListNodeSwap.png)
 
 
