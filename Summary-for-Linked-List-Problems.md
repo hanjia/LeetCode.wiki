@@ -19,6 +19,8 @@
 
 2) Use one pointer to track previous node and another one to track end node
 
+3) Swap nodes in between
+
 ![Swap Node](https://github.com/hanjia/LeetCode/blob/master/LinkedListNodeSwap.png)
 
 
