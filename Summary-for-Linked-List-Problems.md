@@ -27,6 +27,12 @@
 ## Remove Element Problems
 [Problem 19 Remove Nth Node From End Of Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem19_RemoveNthNodeFromEndOfList.java)
 
+Key Points:
+1) Set two pointers: N will the distance between them
+
+2) Move two pointers at the same, and stop util the one ahead reaches the end of the list
+
+
 [Problem 203 Remove Elements From Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem203_RemoveLinkedListElements.java)
 
 [Problem 83 Remove Duplicates From Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem83_RemoveDuplicatesFromSortedList.java)
