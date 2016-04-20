@@ -64,7 +64,7 @@
 #### Key Points
 1) Data structure: HashMap and Doubly Linked List
 
-2) Start with head and tail node for the list. The reason to track a tail node is to easily identify the location to insert a new node O(1).
+2) Start with a head and tail node in the list. The reason to track a tail node is to easily identify the location to insert a new node O(1).
 
 [Problem 160 Intersection Of Two Linked Lists](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem160_IntersectionOfTwoLinkedLists.java)
 
