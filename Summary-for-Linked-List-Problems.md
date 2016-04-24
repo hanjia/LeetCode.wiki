@@ -45,6 +45,9 @@
 
 [Problem 82 Remove Duplicates From Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem82_RemoveDuplicatesFromSortedList2.java)
 
+#### Key Points:
+1) Challenge - How to track the node at which a duplicate is firstly found
+
 
 ## Reverse/Rotate/Partition Linked List Problems
 [Problem 206 Reverse Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem206_ReverseLinkedList.java)
