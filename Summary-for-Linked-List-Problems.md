@@ -7,6 +7,11 @@
 [Problem 23 Merge N Sorted Lists]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem23_MergeNSortedLists.java)
 
+### Key Points:
+1) Use a priority queue as sliding window
+2) Start by pushing the first node of each list into queue
+
+
 ## Swap Node Problems 
 [Problem 24 Swap Nodes In Pairs]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem24_SwapNodeInPair.java)
