@@ -9,6 +9,7 @@
 
 ### Key Points:
 1) Use a priority queue as sliding window
+
 2) Start by pushing the first node of each list into queue
 
 
