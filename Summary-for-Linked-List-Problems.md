@@ -46,7 +46,7 @@
 [Problem 82 Remove Duplicates From Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem82_RemoveDuplicatesFromSortedList2.java)
 
 #### Key Points:
-1) The challenge is to track the node prior to the node at which a duplicate is firstly found. So always check current node's next and next next for duplicates instead of looking at current node itself.
+1) The challenge is to track the predecessor for the node at which a duplicate is firstly found. So always check current node's next and next next for duplicates instead of looking at current node itself.
 
 
 ## Reverse/Rotate/Partition Linked List Problems
