@@ -2,7 +2,7 @@ Welcome to Han's LeetCode wiki!
 
 [Array Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Array-Problems)
 
-[Dynamic Programming & Divide-And-Conquer Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Dynamic-Programming-and-Divide-And-Conquer-Problems)
+[Dynamic Programming & Divide-And-Conquer Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Dynamic-Programming-and-Divide-&-Conquer-Problems)
 
 [Linked List Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Linked-List-Problems)
 
