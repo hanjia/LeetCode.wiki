@@ -7,7 +7,7 @@
 
 #### Key Point
 
-Use a stack to store the parent nodes
+Use a stack to store parent nodes
 
 
 ### Pre-Order Traversal
