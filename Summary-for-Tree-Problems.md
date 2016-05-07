@@ -21,6 +21,10 @@ Use a stack to store the parent nodes
 
 [Problem 110 Balanced Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem110_BalancedBinaryTree.java)
 
+#### Key Point 
+
+Recursion
+
 [Problem 112 Path Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem112_PathSum.java)
 
 [Problem 113 Path Sum 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem113_PathSum2.java)
@@ -53,7 +57,7 @@ Backtracking
 
 #### Key Points
 
-Could be solved by using in-order traversal
+Could be solved by using in-order traversal as well
 
 ## Tree Conversion/Construction
 [Problem 108 Convert Sorted Array Into Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem108_ConvertSortedArrayIntoBinarySearchTree.java)
