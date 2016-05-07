@@ -47,7 +47,7 @@
 [Problem 98 Validate Binary Search Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java)
 
-### Key Points
+#### Key Points
 Could be solved by using in-order traversal
 
 ## Tree Conversion/Construction
