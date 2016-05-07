@@ -48,11 +48,11 @@ Use a stack to store the parent nodes
 [Problem 107 Binary Tree Level Order Traversal 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem107_BinaryTreeLevelOrderTraversal2.java)
 
 [Problem 98 Validate Binary Search Tree]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java) Could be solved by using in-order traversal as well
 
 #### Key Points
 
-Could be solved by using in-order traversal as well
+Use a queue to store previous nodes
 
 ## Tree Conversion/Construction
 [Problem 108 Convert Sorted Array Into Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem108_ConvertSortedArrayIntoBinarySearchTree.java)
