@@ -18,7 +18,7 @@ Use a stack to store the parent nodes
 [Problem 114 Flatten Binary Tree To Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem114_FlattenBinaryTreeToLinkedList.java)
 
 
-## Traversal (backtracking) through recursion
+### Traversal (backtracking) through recursion
 [Problem 100 Same Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem100_SameTree.java)
 
