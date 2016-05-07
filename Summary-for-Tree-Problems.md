@@ -9,6 +9,16 @@
 
 Use a stack to store the parent nodes
 
+
+### Pre-Order Traversal
+[Problem 144 Binary Tree Preorder Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem144_BinaryTreePreorderTraversal.java)
+
+[Problem 297 Serialize And Deserialize Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem297_SerializeAndDeserializeBinaryTree.java)
+
+[Problem 114 Flatten Binary Tree To Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem114_FlattenBinaryTreeToLinkedList.java)
+
+
+## Traversal (backtracking) through recursion
 [Problem 100 Same Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem100_SameTree.java)
 
@@ -21,10 +31,6 @@ Use a stack to store the parent nodes
 
 [Problem 110 Balanced Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem110_BalancedBinaryTree.java)
 
-#### Key Point 
-
-Recursion
-
 [Problem 112 Path Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem112_PathSum.java)
 
 [Problem 113 Path Sum 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem113_PathSum2.java)
@@ -32,17 +38,6 @@ Recursion
 [Problem 226 Invert Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem226_InvertBinaryTree.java)
 
 [Problem 298 Binary Tree Longest Consecutive Sequence](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem298_BinaryTreeLongestConsecutiveSequence.java)
-
-#### Key Point 
-
-Backtracking
-
-### Pre-Order Traversal
-[Problem 144 Binary Tree Preorder Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem144_BinaryTreePreorderTraversal.java)
-
-[Problem 297 Serialize And Deserialize Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem297_SerializeAndDeserializeBinaryTree.java)
-
-[Problem 114 Flatten Binary Tree To Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem114_FlattenBinaryTreeToLinkedList.java)
 
 
 ## Breadth First Search
@@ -77,5 +72,4 @@ Could be solved by using in-order traversal as well
 [Problem 235 Lowest Common Ancestor Of A Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem235_LowestCommonAncestorOfABinarySearchTree.java)
 
 [Problem 236 Lowest Common Ancestor Of A Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem236_LowestCommonAncestorOfABinaryTree.java)
-
 
