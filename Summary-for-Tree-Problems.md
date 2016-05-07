@@ -5,9 +5,6 @@
 [Problem 94 Binary Search Tree Inorder Traversal]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem94_BinaryTreeInOrderTraversal.java)
 
-[Problem 98 Validate Binary Search Tree]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java)
-
 #### Key Point: Use a stack to store the parent nodes
 
 [Problem 100 Same Tree]
@@ -47,6 +44,11 @@
 
 [Problem 107 Binary Tree Level Order Traversal 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem107_BinaryTreeLevelOrderTraversal2.java)
 
+[Problem 98 Validate Binary Search Tree]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java)
+
+### Key Points
+Could be solved by using in-order traversal
 
 ## Tree Conversion/Construction
 [Problem 108 Convert Sorted Array Into Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem108_ConvertSortedArrayIntoBinarySearchTree.java)
