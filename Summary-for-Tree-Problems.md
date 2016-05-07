@@ -5,7 +5,9 @@
 [Problem 94 Binary Search Tree Inorder Traversal]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem94_BinaryTreeInOrderTraversal.java)
 
-#### Key Point: Use a stack to store the parent nodes
+#### Key Point
+
+Use a stack to store the parent nodes
 
 [Problem 100 Same Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem100_SameTree.java)
@@ -27,7 +29,9 @@
 
 [Problem 298 Binary Tree Longest Consecutive Sequence](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem298_BinaryTreeLongestConsecutiveSequence.java)
 
-#### Key Point: backtracking
+#### Key Point 
+
+Backtracking
 
 ### Pre-Order Traversal
 [Problem 144 Binary Tree Preorder Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem144_BinaryTreePreorderTraversal.java)
@@ -48,6 +52,7 @@
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java)
 
 #### Key Points
+
 Could be solved by using in-order traversal
 
 ## Tree Conversion/Construction
