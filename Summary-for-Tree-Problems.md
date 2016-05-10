@@ -43,9 +43,10 @@ Use a stack to store parent nodes
 ## Breadth First Search
 [Problem 102 Binary Tree Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem102_BinaryTreeLevelOrderTraversal.java)
 
+[Problem 107 Binary Tree Level Order Traversal 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem107_BinaryTreeLevelOrderTraversal2.java)
+
 [Problem 103 Binary Tree Zigzag Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem103_BinaryTreeZigzagLevelOrderTraversal.java)
 
-[Problem 107 Binary Tree Level Order Traversal 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem107_BinaryTreeLevelOrderTraversal2.java)
 
 [Problem 98 Validate Binary Search Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java) Could be solved by using in-order traversal as well
@@ -72,4 +73,3 @@ Use a queue to store previous nodes
 [Problem 235 Lowest Common Ancestor Of A Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem235_LowestCommonAncestorOfABinarySearchTree.java)
 
 [Problem 236 Lowest Common Ancestor Of A Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem236_LowestCommonAncestorOfABinaryTree.java)
-
