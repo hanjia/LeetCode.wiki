@@ -5,8 +5,7 @@
 [Problem 94 Binary Search Tree Inorder Traversal]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem94_BinaryTreeInOrderTraversal.java)
 
-#### Key Point
-
+#### Key Point:
 Use a stack to store parent nodes
 
 
@@ -52,8 +51,7 @@ Use a stack to store parent nodes
 [Problem 98 Validate Binary Search Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java) Could be solved by using in-order traversal as well
 
-#### Key Points
-
+#### Key Points:
 Use a queue to store previous nodes
 
 ## Tree Conversion/Construction
