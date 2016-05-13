@@ -47,6 +47,7 @@ Use a stack to store parent nodes
 
 [Problem 103 Binary Tree Zigzag Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem103_BinaryTreeZigzagLevelOrderTraversal.java)
 
+[Problem 314 Binary Tree Vertical Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem314_BinaryTreeVerticalOrderTraversal.java) Use a hashmap to store vertical column values
 
 [Problem 98 Validate Binary Search Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java) Could be solved by using in-order traversal as well
