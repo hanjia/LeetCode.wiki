@@ -1,4 +1,4 @@
-25 problems in total
+26 problems in total
 ## Depth First Search
 
 ### In-Order Traversal
