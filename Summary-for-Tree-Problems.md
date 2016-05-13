@@ -65,6 +65,11 @@ Use a queue to store previous nodes
 
 [Problem 106 Construct Binary Tree From Inorder And Postorder Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem106_ConstructBinaryTreeFromInorderAndPostorderTraversal.java)
 
+#### Key Points:
+1. Use pre or post order to determine the root
+2. Use in order to determine size of the left and right subtree 
+3. Recursion
+
 [Problem 96 Unique Binary Search Trees](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem96_UniqueBinarySearchTrees.java)
 
 [Problem 95 Unique Binary Search Trees 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem95_UniqueBinarySearchTrees2.java)
