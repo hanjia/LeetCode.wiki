@@ -57,15 +57,23 @@ Use a queue to store previous nodes
 ## Tree Conversion/Construction
 [Problem 108 Convert Sorted Array Into Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem108_ConvertSortedArrayIntoBinarySearchTree.java)
 
+#### Key Points:
+1. Find the root node first then left and right subtrees
+2. Pre-order or Top-down
+
 [Problem 109 Convert Sorted List Into Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem109_ConverSortedListIntoBinarySearchTree.java)
+
+#### Key Points:
+1. Need to traverse the linked list first to determine the size
+2. In-order or Bottom-up
 
 [Problem 105 Construct Binary Tree From Preorder And Inorder Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem105_ConstructBinaryTreeFromPreorderAndInorderTraversal.java)
 
 [Problem 106 Construct Binary Tree From Inorder And Postorder Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem106_ConstructBinaryTreeFromInorderAndPostorderTraversal.java)
 
 #### Key Points:
-1. Use pre or post order to determine the root
-2. Use in order to determine size of the left and right subtree 
+1. Use pre- or post-order to determine the root node
+2. Use in-order to determine size of the left and right subtree 
 3. Recursion
 
 [Problem 96 Unique Binary Search Trees](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem96_UniqueBinarySearchTrees.java)
