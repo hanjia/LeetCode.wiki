@@ -1,4 +1,4 @@
-27 problems in total
+28 problems in total
 ## Depth First Search
 
 ### In-Order Traversal
@@ -20,6 +20,7 @@ Use a stack to store parent nodes
 ### Traversal (backtracking) through recursion
 
 1. Comparison
+
 [Problem 100 Same Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem100_SameTree.java)
 
@@ -28,6 +29,7 @@ Use a stack to store parent nodes
 
 
 2. Depth
+
 [Problem 104 Maximum Depth of Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem104_MaximumDepthOfBinaryTree.java)
 
 [Problem 111 Minimum Depth Of Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem111_MinimumDepthOfBinaryTree.java)
@@ -36,6 +38,7 @@ Use a stack to store parent nodes
 
 
 3. Combination
+
 [Problem 112 Path Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem112_PathSum.java)
 
 [Problem 113 Path Sum 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem113_PathSum2.java)
