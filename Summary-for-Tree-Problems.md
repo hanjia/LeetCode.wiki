@@ -1,4 +1,4 @@
-26 problems in total
+27 problems in total
 ## Depth First Search
 
 ### In-Order Traversal
@@ -24,15 +24,20 @@ Use a stack to store parent nodes
 [Problem 101 Symmetric Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem101_SymmetricTree.java)
 
+
+
 [Problem 104 Maximum Depth of Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem104_MaximumDepthOfBinaryTree.java)
 
 [Problem 111 Minimum Depth Of Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem111_MinimumDepthOfBinaryTree.java)
 
 [Problem 110 Balanced Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem110_BalancedBinaryTree.java)
 
+
 [Problem 112 Path Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem112_PathSum.java)
 
 [Problem 113 Path Sum 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem113_PathSum2.java)
+
+[Problem 257 Binary Tree Paths](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem257_BinaryTreePaths.java)
 
 [Problem 226 Invert Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem226_InvertBinaryTree.java)
 
