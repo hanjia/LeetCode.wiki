@@ -32,7 +32,7 @@ Use a stack to store parent nodes
 
 [Problem 112 Path Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem112_PathSum.java)
 
-[Problem 113 Path Sum 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem113_PathSum2.java) Need to remove a node from list after trying its subtree
+[Problem 113 Path Sum 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem113_PathSum2.java)
 
 [Problem 226 Invert Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem226_InvertBinaryTree.java)
 
@@ -82,6 +82,11 @@ Use a queue to store previous nodes
 
 
 ## Lowest Common Ancestor
-[Problem 235 Lowest Common Ancestor Of A Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem235_LowestCommonAncestorOfABinarySearchTree.java) Using BST's nature: compare two given nodes with a parent node
-
 [Problem 236 Lowest Common Ancestor Of A Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem236_LowestCommonAncestorOfABinaryTree.java)
+
+[Problem 235 Lowest Common Ancestor Of A Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem235_LowestCommonAncestorOfABinarySearchTree.java) Because of BST's nature, just need to compare two given nodes to a parent node.
+
+#### Key Points:
+Use recursion
+
+
