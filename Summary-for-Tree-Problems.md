@@ -19,7 +19,7 @@ Use a stack to store parent nodes
 
 ### Traversal (backtracking) through recursion
 
-1. Comparison
+* Comparison
 
 [Problem 100 Same Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem100_SameTree.java)
@@ -28,7 +28,7 @@ Use a stack to store parent nodes
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem101_SymmetricTree.java)
 
 
-2. Depth
+* Depth
 
 [Problem 104 Maximum Depth of Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem104_MaximumDepthOfBinaryTree.java)
 
@@ -37,7 +37,7 @@ Use a stack to store parent nodes
 [Problem 110 Balanced Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem110_BalancedBinaryTree.java)
 
 
-3. Combination
+* Combination
 
 [Problem 112 Path Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem112_PathSum.java)
 
@@ -91,7 +91,7 @@ Use a queue to store previous nodes
 2. Use in-order to determine size of the left and right subtree 
 3. Recursion
 
-[Problem 96 Unique Binary Search Trees](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem96_UniqueBinarySearchTrees.java) DP solution to get a quicker result
+[Problem 96 Unique Binary Search Trees](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem96_UniqueBinarySearchTrees.java) DP solution to get a quicker result as only a count is needed
 
 [Problem 95 Unique Binary Search Trees 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem95_UniqueBinarySearchTrees2.java) Backtracking to exhaust all possible solutions
 
