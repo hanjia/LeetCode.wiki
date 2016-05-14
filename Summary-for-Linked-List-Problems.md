@@ -64,6 +64,15 @@ The challenge is to track the predecessor for the node at which a duplicate is f
 
 [Problem 142 Linked List Cycle 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem142_LinkedListCycle2.java)
 
+#### Key Points:
+
+
+[Problem 160 Intersection Of Two Linked Lists](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem160_IntersectionOfTwoLinkedLists.java)
+
+#### Key Points:
+1. Get the gap n between two lists' size
+2. Move the pointer for the longer list n steps ahead
+3. Move two pointers at the same time until their values are equal
 
 ## Other Problems
 [Problem 2 Add Two Numbers](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem2_AddTwoNumber.java)
@@ -74,6 +83,3 @@ The challenge is to track the predecessor for the node at which a duplicate is f
 1) Data structure: HashMap and Doubly Linked List
 
 2) Start with a head and tail node in the list. The reason to track a tail node is to easily identify the location to insert a new node O(1).
-
-[Problem 160 Intersection Of Two Linked Lists](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem160_IntersectionOfTwoLinkedLists.java)
-
