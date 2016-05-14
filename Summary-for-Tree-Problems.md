@@ -76,9 +76,9 @@ Use a queue to store previous nodes
 2. Use in-order to determine size of the left and right subtree 
 3. Recursion
 
-[Problem 96 Unique Binary Search Trees](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem96_UniqueBinarySearchTrees.java)
+[Problem 96 Unique Binary Search Trees](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem96_UniqueBinarySearchTrees.java) DP solution to get a quicker result
 
-[Problem 95 Unique Binary Search Trees 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem95_UniqueBinarySearchTrees2.java)
+[Problem 95 Unique Binary Search Trees 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem95_UniqueBinarySearchTrees2.java) Backtracking to exhaust all possible solutions
 
 
 ## Lowest Common Ancestor
