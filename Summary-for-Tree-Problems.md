@@ -34,10 +34,6 @@ Use a stack to store parent nodes
 
 [Problem 113 Path Sum 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem113_PathSum2.java)
 
-#### Key Points:
-1. Backtracking (recursive)
-2. Pre-order traversal
-
 [Problem 226 Invert Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem226_InvertBinaryTree.java)
 
 [Problem 298 Binary Tree Longest Consecutive Sequence](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem298_BinaryTreeLongestConsecutiveSequence.java)
