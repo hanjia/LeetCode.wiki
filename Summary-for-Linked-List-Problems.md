@@ -62,10 +62,14 @@ The challenge is to track the predecessor for the node at which a duplicate is f
 ## Linked List With Cycle Problems
 [Problem 141 Linked List Cycle](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem141_LinkedListCycle.java)
 
+#### Key Points:
+Use two pointers：p1 moves one step a time; p2 moves two steps a time. Stop when they meet and return true.
+
 [Problem 142 Linked List Cycle 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem142_LinkedListCycle2.java)
 
 #### Key Points:
-
+1. Follow the same approach above
+2. Trick: the location at which two points stop has the same distance to the entrance with the beginning of the list
 
 [Problem 160 Intersection Of Two Linked Lists](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem160_IntersectionOfTwoLinkedLists.java)
 
