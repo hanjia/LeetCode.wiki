@@ -18,6 +18,8 @@ Use a stack to store parent nodes
 
 
 ### Traversal (backtracking) through recursion
+
+1. Comparison
 [Problem 100 Same Tree]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem100_SameTree.java)
 
@@ -25,7 +27,7 @@ Use a stack to store parent nodes
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem101_SymmetricTree.java)
 
 
-
+2. Depth
 [Problem 104 Maximum Depth of Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem104_MaximumDepthOfBinaryTree.java)
 
 [Problem 111 Minimum Depth Of Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem111_MinimumDepthOfBinaryTree.java)
@@ -33,13 +35,12 @@ Use a stack to store parent nodes
 [Problem 110 Balanced Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem110_BalancedBinaryTree.java)
 
 
+3. Combination
 [Problem 112 Path Sum](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem112_PathSum.java)
 
 [Problem 113 Path Sum 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem113_PathSum2.java)
 
 [Problem 257 Binary Tree Paths](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem257_BinaryTreePaths.java)
-
-[Problem 226 Invert Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem226_InvertBinaryTree.java)
 
 [Problem 298 Binary Tree Longest Consecutive Sequence](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem298_BinaryTreeLongestConsecutiveSequence.java)
 
@@ -60,6 +61,12 @@ Use a stack to store parent nodes
 Use a queue to store previous nodes
 
 ## Tree Conversion/Construction
+
+[Problem 226 Invert Binary Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem226_InvertBinaryTree.java)
+
+[Problem156 Binary Tree Upside Down](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem156_BinaryTreeUpsideDown.java)
+
+
 [Problem 108 Convert Sorted Array Into Binary Search Tree](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem108_ConvertSortedArrayIntoBinarySearchTree.java)
 
 #### Key Points:
