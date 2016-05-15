@@ -54,6 +54,9 @@ The challenge is to track the predecessor for the node at which a duplicate is f
 
 [Problem 92 Reverse Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem92_ReverseLinkedList2.java)
 
+#### Key Points:
+Reversing problems need to use three points, and take four steps for each pair of nodes 
+
 [Problem 61 Rotate Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem61_RotateList.java)
 
 [Problem 86 Partition Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem86_PartitionList.java)
