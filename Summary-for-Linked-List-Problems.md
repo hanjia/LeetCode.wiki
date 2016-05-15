@@ -81,6 +81,10 @@ Use two pointers：p1 moves one step a time; p2 moves two steps a time. Stop whe
 ## Other Problems
 [Problem 2 Add Two Numbers](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem2_AddTwoNumber.java)
 
+#### Key Points:
+1. Carry-on
+2. Determine whether a new digit is needed
+
 [Problem 146 LRU Cache](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem146_LRUCache.java)
 
 #### Key Points
