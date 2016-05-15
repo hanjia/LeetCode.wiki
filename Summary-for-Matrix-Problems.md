@@ -1,4 +1,4 @@
-7 problems in total
+8 problems in total
 
 
 [Problem 36 Validate Sudoku]
@@ -6,6 +6,9 @@
 
 [Problem 48 Rotate Image]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem48_RotateImage.java)
+
+#### Key Points:
+Diagonal Swap + Upside Down Swap
 
 [Problem 73 Set Matrix Zeroes]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem73_SetMatrixZeroes.java)
