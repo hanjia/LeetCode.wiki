@@ -16,11 +16,18 @@ Diagonal Swap + Upside Down Swap
 [Problem 73 Set Matrix Zeroes]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem73_SetMatrixZeroes.java)
 
+## Spiral Matrix
+
 [Problem 54 Spiral Matrix]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem54_SpiralMatrix.java)
 
 [Problem 59 Spiral Matrix 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem59_SpiralMatrix2.java)
+
+#### Key Points:
+One big difference between two problems is that in the first question the matrix could be square or rectangle, the second one will be a square.
+
+## Search in Matrix
 
 [Problem 74 Search 2D Matrix]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem74_Search2DMatrix.java)
