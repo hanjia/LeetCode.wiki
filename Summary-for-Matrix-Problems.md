@@ -17,8 +17,15 @@
 [Problem 74 Search 2D Matrix]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem74_Search2DMatrix.java)
 
+#### Key Points:
+Binary Search
+
 [Problem 240 Search 2D Matrix 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem240_Search2DMatrix2.java)
+
+#### Key Points:
+1. Starting from top right corner
+2. Staircase walk
 
 ## Other Problems
 
