@@ -44,4 +44,10 @@ Diagonal Swap + Upside Down Swap
 [Problem 73 Set Matrix Zeroes]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem73_SetMatrixZeroes.java)
 
+#### Key Points:
+1. Check whether column 1 and row 1 has zeroes
+2. Mark any OTHER zeroes in the matrix (x, y ordinates) on column 1 and row 1
+3. Set zeroes based on the marks (except for column 1 and row 1)
+4. Last step, set zeroes for column 1 and row 1 if they have any
+
 [Problem 286 Walls and Gates](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem286_WallsAndGates.java)
