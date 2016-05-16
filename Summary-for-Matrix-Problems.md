@@ -9,7 +9,8 @@
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem59_SpiralMatrix2.java)
 
 #### Key Points:
-One big difference between two problems is that in the first question the matrix could be square or rectangle, the second one will be a square.
+1. One big difference between two problems is that in the first question the matrix could be square or rectangle, the second one will be a square. For square, the last step is to process only one element. But for rectangle, a line will be left for the last step.
+2. Need to track the round so can be used to determine boundaries
 
 ## Search in Matrix
 
@@ -35,4 +36,5 @@ Diagonal Swap + Upside Down Swap
 
 [Problem 73 Set Matrix Zeroes]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem73_SetMatrixZeroes.java)
+
 [Problem 286 Walls and Gates](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem286_WallsAndGates.java)
