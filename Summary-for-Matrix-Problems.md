@@ -1,4 +1,4 @@
-8 problems in total
+9 problems in total
 
 
 [Problem 36 Validate Sudoku]
