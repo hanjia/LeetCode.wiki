@@ -4,6 +4,9 @@
 [Problem 36 Validate Sudoku]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem36_ValidateSudoku.java)
 
+#### Key Points:
+1) Column 2) Row 3) 3 X 3 Matrix
+
 [Problem 48 Rotate Image]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem48_RotateImage.java)
 
