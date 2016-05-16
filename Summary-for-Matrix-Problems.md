@@ -10,7 +10,7 @@
 
 #### Key Points:
 1. One big difference between two problems is that in the first question the matrix could be square or rectangle, the second one will be a square. For square, the last step is to process only one element. But for rectangle, a line will be left for the last step.
-2. Need to track the round so can be used to determine boundaries
+2. Need to track the round number so can be used to determine boundaries
 
 ## Search in Matrix
 
