@@ -125,7 +125,7 @@ Need to evaluate different conditions based on the pattern's characteristics, su
 [Problem 161 One Edit Distance](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem161_OneEditDistance.java)
 
 #### Key Points:
-The distance is because of 1) modification; 2) deletion
+The distance can be attributed to 1) modification; 2) deletion
 
 [Problem 6 ZigZag]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem6_ZigZag.java)
