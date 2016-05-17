@@ -76,18 +76,13 @@ Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
 [Problem 9 Palindrome Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem9_PalindromeNumber.java)
 
-Algorithm: Rule out the negative case. Simply reverse the string and compare the result with the original string
-
-Time Complexity: O(n): Space Complexity: O(1)
-
-
 [Problem 135 Valid Palindrome]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem135_ValidPalindrome.java)
 
 #### Key Points:
-Simply reverse the string and compare the result with the original string
+1. Simply reverse the string and compare the result with the original string
+2. Time Complexity: O(n): Space Complexity: O(n)
 
-Time Complexity: O(n): Space Complexity: O(1)
 
 [Problem 214 Shortest Palindrome](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem214_ShortestPalindrome.java)
 
