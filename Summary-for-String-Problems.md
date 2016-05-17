@@ -1,4 +1,4 @@
-22 problems in total
+23 problems in total
 
 ### HashTable Related Problems
 [Problem 3 Find Longest Sub String]
@@ -81,14 +81,15 @@ Algorithm: Rule out the negative case. Simply reverse the string and compare the
 Time Complexity: O(n): Space Complexity: O(1)
 
 
-
 [Problem 135 Valid Palindrome]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem135_ValidPalindrome.java)
 
-Algorithm: Rule out the negative case. Simply reverse the string and compare the result with the original string
+#### Key Points:
+Simply reverse the string and compare the result with the original string
 
 Time Complexity: O(n): Space Complexity: O(1)
 
+[Problem 214 Shortest Palindrome](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem214_ShortestPalindrome.java)
 
 ### Backtracking Related Problems
 [Problem 93 Restore IP Addresses](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem93_RestoreIPAddresses.java)
