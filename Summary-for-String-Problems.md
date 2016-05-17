@@ -1,6 +1,6 @@
 23 problems in total
 
-### HashTable Related Problems
+## Hash Table
 [Problem 3 Find Longest Sub String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem3_LongestSubstring.java)
 
@@ -31,7 +31,7 @@ Time Complexity: O(n ^ 2 /m), Space Complexity: O(m * n).
 
 
 
-### Number-String Conversion Problems
+## Number-String Conversion
 [Problem 8 String to Integer (atoi)]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem8_StringToInteger.java)
 
@@ -53,7 +53,7 @@ Algorithm:
 
 Time Complexity:
 
-### Parentheses Problems
+## Parentheses Problems
 [Problem 20 Valid Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem20_ValidParentheses.java)
 
@@ -72,7 +72,7 @@ Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
 
 
 
-### Palindrome Problems
+## Palindrome Problems
 [Problem 9 Palindrome Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem9_PalindromeNumber.java)
 
@@ -91,7 +91,7 @@ Time Complexity: O(n): Space Complexity: O(1)
 
 [Problem 214 Shortest Palindrome](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem214_ShortestPalindrome.java)
 
-### Backtracking Related Problems
+## Backtracking
 [Problem 93 Restore IP Addresses](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem93_RestoreIPAddresses.java)
 
 [Problem 17 Letter Combinations Of A Phone Number]
@@ -99,7 +99,7 @@ Time Complexity: O(n): Space Complexity: O(1)
 
 
 
-### Other Problems
+## Other Problems
 [Problem 14 Longest Common Prefix]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem14_LongestCommonPrefix.java)
 
