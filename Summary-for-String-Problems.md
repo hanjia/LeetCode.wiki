@@ -108,6 +108,8 @@ Time Complexity: O(n): Space Complexity: O(1)
 [Problem 179 Largest Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem179_LargestNumber.java)
 
+#### Key Points:
+Need to use a comparator to sort the array. s1 + s2 vs s2 + s1
 
 
 [Problem 38 Count And Say]
@@ -115,6 +117,9 @@ Time Complexity: O(n): Space Complexity: O(1)
 
 [Problem 49 Group Anagrams]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem49_GroupAnagrams.java)
+
+#### Key Points:
+First group and store in a map. Then sort the strings in a group.
 
 [Problem 6 ZigZag]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem6_ZigZag.java)
