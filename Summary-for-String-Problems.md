@@ -121,11 +121,14 @@ Need to use a comparator to sort the array. s1 + s2 vs s2 + s1
 #### Key Points:
 First group and store in a map. Then sort the strings in a group.
 
+[Problem 10 Regular Expression Matching](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem10_RegularExpressionMatching.java)
+
+#### Key Points:
+Need to evaluate different conditions based on the pattern's characteristics, such as length, first character, and second character.
+
+[Problem 161 One Edit Distance](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem161_OneEditDistance.java)
+
 [Problem 6 ZigZag]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem6_ZigZag.java)
 
 Algorithm:  ZigZag size (A -> F will be one ZigZag) will be (2 * nRows - 2). The first and last row element will be easy: Iterate all the elements and print the elements at (rowNumber + zigzagSize). Rows between first and last rows: Besides elements at (rowNumber + zigzagSize). We also need to fetch elements at rowNumber + zigzagSize * 2 - rowNumber * 2
-
-[Problem 10 Regular Expression Matching](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem10_RegularExpressionMatching.java)
-
-[Problem 161 One Edit Distance](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem161_OneEditDistance.java)
