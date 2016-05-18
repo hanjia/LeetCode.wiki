@@ -4,23 +4,26 @@
 [Problem 3 Find Longest Sub String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem3_LongestSubstring.java)
 
-Algorithm: Create an array of integer with size as 256. The index is an ascii code for the character, and the value is the location of the most recent occurrence of the character. Use two pointers: start and end. The start pointer will be used to track the start of the substring. The end pointer will keep moving forward to the end of the string.
-
-Time Complexity: O(n), Space Complexity: 1.
+##### Key Points:
+1. Create an array of integer with size as 256. The index is an ascii code for the character, and the value is the location of the most recent occurrence of the character. 
+2. Use two pointers. The start pointer will be used to track the start of the substring. The end pointer will keep moving towards the end of the string.
+3. Time Complexity: O(n), Space Complexity: 1.
 
 [Problem 242 Valid Anagram]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem242_ValidAnagram.java)
 
-Algorithm: Create an array of integer with size as 26 because the string contains only lowercase alphabets. The index is the order of the alphabet in alphabet list. The value is a counter for the alphabet). Traverse the two strings at the same time, and always increment the counter for the character in the first string while decrement the counter for the character in the second string.
-
-Time Complexity: O(n), Space Complexity: 1.
+##### Key Points:
+1. Create an array of integer with size as 26 as the string contains only lowercase alphabets. The index is the order of the alphabet in alphabet list. The value is a counter for the alphabet. 
+2. Traverse the two strings at the same time, and always increment the counter for the character in the first string while decrement the counter for the character in the second string.
+3. Time Complexity: O(n), Space Complexity: 1.
 
 [Problem 30 Substring With Concatenation Of All Words]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
 
-Algorithm: Create a Hash map to store the frequency of each word by traversing the input array of words. Need to pay special attention to two cases: duplicates of a matching word ("foofoofoobar"); multiple results in a row ("foobarfoobar")
-
-Time Complexity: O(n ^ 2 /m), Space Complexity: O(m * n).
+##### Key Points:
+1. Create a Hash map to store the frequency of each word by traversing the input array of words. 
+2. Need to pay special attention to two cases: duplicates of a matching word ("foofoofoobar"); multiple results in a row ("foobarfoobar")
+3. Time Complexity: O(n ^ 2 /m), Space Complexity: O(m * n).
 
 
 [Problem 30 Substring With Concatenation Of All Words]
@@ -29,7 +32,7 @@ Time Complexity: O(n ^ 2 /m), Space Complexity: O(m * n).
 
 [Problem 288 Unique Word Abbreviation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem288_UniqueWordAbbreviation.java)
 
-[Problem 76 Minimum Window Substring]()
+[Problem 76 Minimum Window Substring](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem76_MinimumWindowSubstring.java)
 
 ## Number-String Conversion
 [Problem 8 String to Integer (atoi)]
