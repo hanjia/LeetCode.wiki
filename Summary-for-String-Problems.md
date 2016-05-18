@@ -67,9 +67,10 @@ Time Complexity:
 [Problem 22 Generate Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem22_GenerateParentheses.java)
 
-Algorithm: Use recursion to implement backtracking. Two base cases: number of opening parentheses is smaller than closing parentheses; both opening and closing parentheses are exhausted.
-
-Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
+##### Key Points:
+1. Use recursion to implement backtracking. 
+2. Two base cases: number of opening parentheses is smaller than closing parentheses; both opening and closing parentheses are exhausted.
+3. Time Complexity: O(n! / [(n-k)!k!] * k^2): Space Complexity: O(1)
 
 
 
