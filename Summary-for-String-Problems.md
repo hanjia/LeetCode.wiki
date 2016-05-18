@@ -80,6 +80,10 @@ Time Complexity:
 [Problem 17 Letter Combinations Of A Phone Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem17_LetterCombinationsOfAPhoneNumber.java)
 
+##### Key Points:
+1. Pay attention to the base case
+2. Recursive case pattern: add element -> recursion to next level -> remove element
+
 [Problem 22 Generate Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem22_GenerateParentheses.java)
 
