@@ -35,23 +35,17 @@ Time Complexity: O(n ^ 2 /m), Space Complexity: O(m * n).
 [Problem 8 String to Integer (atoi)]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem8_StringToInteger.java)
 
-Algorithm: Multiply the previous result with 10 and plus the current digit. Repeat the calculation from the beginning of the string to the end. Two things to pay attention: 1) Check positive or negative; 2) Use double to store the result, and check whether the result is out of range. 
-
-Time Complexity: O(n), Space Complexity: 1.
+##### Key Points:
+1. Multiply the previous result with 10 and plus the current digit. 
+2. Repeat the calculation from the beginning of the string to the end. 
+3. Two things to pay attention: 1) Check positive or negative; 2) Use double to store the result, and check whether the result is out of range. 
+4. Time Complexity: O(n), Space Complexity: 1.
 
 [Problem 12 Integer to Roman]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem12_IntegerToRoman.java)
 
-Algorithm:
-
-Time Complexity:
-
 [Problem 13 Roman to Integer]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem13_RomanToInteger.java)
-
-Algorithm:
-
-Time Complexity:
 
 ## Palindrome Problems
 [Problem 9 Palindrome Number]
