@@ -86,7 +86,10 @@ Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
 
 [Problem 214 Shortest Palindrome](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem214_ShortestPalindrome.java)
 
-[Problem 5 Longest Palindrome] (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem5_LongestPalindromicString.java) It's included in DP section.
+##### Key Points:
+1. One important restriction: only adding characters in front it
+
+[Problem 5 Longest Palindrome] (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem5_LongestPalindromicString.java) Included in DP section.
 
 ## Backtracking
 [Problem 93 Restore IP Addresses](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem93_RestoreIPAddresses.java)
