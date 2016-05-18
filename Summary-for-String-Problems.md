@@ -87,7 +87,9 @@ Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
 [Problem 214 Shortest Palindrome](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem214_ShortestPalindrome.java)
 
 ##### Key Points:
-1. One important restriction: only adding characters in front it
+1. An important restriction: only adding characters in front 
+2. Recursively make the substring palindromic
+3. Attach prefix (reversed) and suffix (original)
 
 [Problem 5 Longest Palindrome] (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem5_LongestPalindromicString.java) Included in DP section.
 
