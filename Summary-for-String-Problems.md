@@ -105,7 +105,7 @@ Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem179_LargestNumber.java)
 
 ##### Key Points:
-Need to use a comparator to sort the array. s1 + s2 vs s2 + s1
+Need to use a comparator to sort the array: (s1 + s2) VS. (s2 + s1)
 
 
 [Problem 38 Count And Say]
