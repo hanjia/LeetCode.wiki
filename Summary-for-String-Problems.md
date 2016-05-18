@@ -104,7 +104,7 @@ Time Complexity: O(n!/[(n-k)!k!] * k^2): Space Complexity: O(1)
 [Problem 179 Largest Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem179_LargestNumber.java)
 
-#### Key Points:
+##### Key Points:
 Need to use a comparator to sort the array. s1 + s2 vs s2 + s1
 
 
@@ -114,23 +114,23 @@ Need to use a comparator to sort the array. s1 + s2 vs s2 + s1
 [Problem 49 Group Anagrams]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem49_GroupAnagrams.java)
 
-#### Key Points:
+##### Key Points:
 First group and store in a map. Then sort the strings in a group.
 
 [Problem 10 Regular Expression Matching](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem10_RegularExpressionMatching.java)
 
-#### Key Points:
+##### Key Points:
 Need to evaluate different conditions based on the pattern's characteristics, such as length, first character, and second character.
 
 [Problem 161 One Edit Distance](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem161_OneEditDistance.java)
 
-#### Key Points:
+##### Key Points:
 The distance can be attributed to 1) modification; 2) deletion
 
 [Problem 6 ZigZag]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem6_ZigZag.java)
 
-#### Key Points:
+##### Key Points:
 1. ZigZag size (A -> F will be one ZigZag) will be (2 * nRows - 2). 
 2. The first and last row element will be easy: Iterate all the elements and print the elements at (rowNumber + zigzagSize). 
 3. Rows between first and last rows: Besides elements at (rowNumber + zigzagSize). 
