@@ -1,4 +1,4 @@
-23 problems in total
+22 problems in total
 
 ## Hash Table
 [Problem 3 Find Longest Sub String]
@@ -53,27 +53,6 @@ Algorithm:
 
 Time Complexity:
 
-## Parentheses Problems
-[Problem 20 Valid Parentheses]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem20_ValidParentheses.java)
-
-##### Key Points:
-1. Traverse the array and use a stack to store all the opening parentheses (e.g."(", "{", "[") encountered. 
-2. Every time find a closing parenthesis, we pop up the top element from the stack to check whether it is the corresponding opening parenthesis
-3. Time Complexity: O(n), Space Complexity: O(n)
-
-
-
-[Problem 22 Generate Parentheses]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem22_GenerateParentheses.java)
-
-##### Key Points:
-1. Use recursion to implement backtracking. 
-2. Two base cases: number of opening parentheses is smaller than closing parentheses; both opening and closing parentheses are exhausted.
-3. Time Complexity: O(n! / [(n-k)!k!] * k^2): Space Complexity: O(1)
-
-
-
 ## Palindrome Problems
 [Problem 9 Palindrome Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem9_PalindromeNumber.java)
@@ -101,7 +80,13 @@ Time Complexity:
 [Problem 17 Letter Combinations Of A Phone Number]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem17_LetterCombinationsOfAPhoneNumber.java)
 
+[Problem 22 Generate Parentheses]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem22_GenerateParentheses.java)
 
+##### Key Points:
+1. Use recursion to implement backtracking. 
+2. Two base cases: number of opening parentheses is smaller than closing parentheses; both opening and closing parentheses are exhausted.
+3. Time Complexity: O(n! / [(n-k)!k!] * k^2): Space Complexity: O(1)
 
 ## Other Problems
 [Problem 14 Longest Common Prefix]
