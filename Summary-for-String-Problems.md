@@ -130,4 +130,8 @@ The distance can be attributed to 1) modification; 2) deletion
 [Problem 6 ZigZag]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem6_ZigZag.java)
 
-Algorithm:  ZigZag size (A -> F will be one ZigZag) will be (2 * nRows - 2). The first and last row element will be easy: Iterate all the elements and print the elements at (rowNumber + zigzagSize). Rows between first and last rows: Besides elements at (rowNumber + zigzagSize). We also need to fetch elements at rowNumber + zigzagSize * 2 - rowNumber * 2
+#### Key Points:
+1. ZigZag size (A -> F will be one ZigZag) will be (2 * nRows - 2). 
+2. The first and last row element will be easy: Iterate all the elements and print the elements at (rowNumber + zigzagSize). 
+3. Rows between first and last rows: Besides elements at (rowNumber + zigzagSize). 
+4. We also need to fetch elements at rowNumber + zigzagSize * 2 - rowNumber * 2
