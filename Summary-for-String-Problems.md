@@ -25,8 +25,11 @@
 2. Need to pay special attention to two cases: duplicates of a matching word ("foofoofoobar"); multiple results in a row ("foobarfoobar")
 3. Time Complexity: O(n ^ 2 /m), Space Complexity: O(m * n).
 
-
 [Problem 288 Unique Word Abbreviation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem288_UniqueWordAbbreviation.java)
+
+##### Key Points:
+Create a Hash map to store mapping between abbreviated string and a set of strings. 
+
 
 [Problem 76 Minimum Window Substring](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem76_MinimumWindowSubstring.java)
 
