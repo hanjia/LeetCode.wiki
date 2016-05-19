@@ -1,4 +1,4 @@
-22 problems in total
+24 problems in total
 
 ## Hash Table
 [Problem 3 Find Longest Sub String]
@@ -65,7 +65,7 @@
 2. Recursively make the substring palindromic
 3. Attach prefix (reversed) and suffix (original)
 
-[Problem 5 Longest Palindrome] (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem5_LongestPalindromicString.java) Included in DP section.
+[Problem 5 Longest Palindrome] Included in DP section.
 
 ## Backtracking
 [Problem 93 Restore IP Addresses](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem93_RestoreIPAddresses.java)
@@ -126,3 +126,7 @@ The distance can be attributed to 1) modification; 2) deletion
 2. The first and last row element will be easy: Iterate all the elements and print the elements at (rowNumber + zigzagSize). 
 3. Rows between first and last rows: Besides elements at (rowNumber + zigzagSize). 
 4. We also need to fetch elements at rowNumber + zigzagSize * 2 - rowNumber * 2
+
+[Problem 58 Length Of Last Word](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem58_LengthOfLastWord.java)
+
+[Problem 67 Add Binary](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem67_AddBinary.java)
