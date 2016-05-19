@@ -6,7 +6,7 @@
 
 ##### Key Points:
 1. Create an array of integer with size as 256. The index is an ascii code for the character, and the value is the location of the most recent occurrence of the character. 
-2. Use two pointers. The start pointer will be used to track the start of the substring. The end pointer will keep moving towards the end of the string.
+2. Use two pointers: The start pointer will be used to track the start of the substring. The end pointer will keep moving towards the end of the string. Once the end pointer reached a duplicate char, the start pointer will be reset to the next char.
 3. Time Complexity: O(n), Space Complexity: 1.
 
 [Problem 242 Valid Anagram]
