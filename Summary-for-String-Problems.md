@@ -15,7 +15,7 @@
 ##### Key Points:
 1. Similar to the longest substring without repeating character problem
 1. Create a Hash map for the frequency of each word in the array. 
-2. Need to pay special attention to two cases: duplicates of a matching word ("foofoofoobar"); multiple results in a row ("foobarfoobar")
+2. Need to pay attention to two special cases: duplicates of a matching word ("foofoofoobar"); multiple results in a row ("foobarfoobar")
 3. Time Complexity: O(n), Space Complexity: O(m * n).
 
 [Problem 242 Valid Anagram]
