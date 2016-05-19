@@ -9,6 +9,15 @@
 2. Use two pointers: The start pointer will be used to track the start of the substring. The end pointer will keep moving towards the end of the string. Once the end pointer reached a duplicate char, the start pointer will be reset to the next char.
 3. Time Complexity: O(n), Space Complexity: 1.
 
+[Problem 30 Substring With Concatenation Of All Words]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
+
+##### Key Points:
+1. Similar to the longest substring without repeating character problem
+1. Create a Hash map for the frequency of each word in the array. 
+2. Need to pay special attention to two cases: duplicates of a matching word ("foofoofoobar"); multiple results in a row ("foobarfoobar")
+3. Time Complexity: O(n), Space Complexity: O(m * n).
+
 [Problem 242 Valid Anagram]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem242_ValidAnagram.java)
 
@@ -17,21 +26,14 @@
 2. Traverse the two strings at the same time, and always increment the counter for the character in the first string while decrement the counter for the character in the second string.
 3. Time Complexity: O(n), Space Complexity: 1.
 
-[Problem 30 Substring With Concatenation Of All Words]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
-
-##### Key Points:
-1. Create a Hash map to store the frequency of each word by traversing the input array of words. 
-2. Need to pay special attention to two cases: duplicates of a matching word ("foofoofoobar"); multiple results in a row ("foobarfoobar")
-3. Time Complexity: O(n), Space Complexity: O(m * n).
 
 [Problem 288 Unique Word Abbreviation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem288_UniqueWordAbbreviation.java)
 
 ##### Key Points:
 Create a Hash map to store mapping between abbreviated string and a set of strings. 
 
-
 [Problem 76 Minimum Window Substring](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem76_MinimumWindowSubstring.java)
+
 
 ## Number-String Conversion
 [Problem 8 String to Integer (atoi)]
