@@ -17,7 +17,7 @@
 
 This is a classical Dynamic Programming problem. The detail about the algorithm can be found in the book "Algorithms" Chapter 6.3 (by S. Dasgupta, C.H. Papadimitriou, and U.V. Vazirani).
 
-#### Key Points: 
+##### Key Points: 
 
 1) The key for DP is to find a way to decompose the problem so that we can write out a formula to expresses it in subproblems. This may require some experimentation.
 
