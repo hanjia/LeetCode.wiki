@@ -8,5 +8,7 @@
 2. Every time find a closing parenthesis, we pop up the top element from the stack to check whether it is the corresponding opening parenthesis
 3. Time Complexity: O(n), Space Complexity: O(n)
 
+[Problem 32 Longest Validate Parentheses]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem32_LongestValidParentheses.java)
 
 [Problem 71 Simplify Path](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem71_SimplifyPath.java)
