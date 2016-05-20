@@ -1,4 +1,4 @@
-2 problems in total
+3 problems in total
 
 [Problem 20 Valid Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem20_ValidParentheses.java)
