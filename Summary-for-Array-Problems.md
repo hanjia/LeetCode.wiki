@@ -83,6 +83,7 @@
 [Problem 79 Word Search]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem79_WordSearch.java)
 
+[Problem 89 Grey Code](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem89_GrayCode.java)
 
 #### Key Points: 
 
@@ -110,8 +111,6 @@ Two Pointers
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem280_WiggleSort.java)
 
 [Problem 31 Next Permutation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem31_NextPermutation.java)
-
-[Problem 89 Grey Code](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem89_GrayCode.java)
 
 [Problem 75 Sort Colors](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem75_SortColors.java)
 
