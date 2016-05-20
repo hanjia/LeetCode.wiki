@@ -89,14 +89,6 @@
 Use recursion to implement backtracking
 
 
-## Two-Array Problems
-
-[Problem 4 Median Of Two Sorted Array](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem4_MedianOfTwoSortedArray.java)
-
-[Problem 88 Merge Two Sorted Array](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem88_MergeTwoSortedArray.java)
-
-
-
 ## Other Questions 
 [Problem 66 Plus One](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem66_PlusOne.java)
 
@@ -118,10 +110,6 @@ Two Pointers
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem280_WiggleSort.java)
 
 [Problem 31 Next Permutation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem31_NextPermutation.java)
-
-[Problem 179 Largest Number](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem179_LargestNumber.java)
-
-Use a comparator for array
 
 [Problem 89 Grey Code](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem89_GrayCode.java)
 
