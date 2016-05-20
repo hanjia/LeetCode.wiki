@@ -1,4 +1,4 @@
-14 problems in total
+13 problems in total
 
 ## Dynamic Programming
 
@@ -31,13 +31,19 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 [Problem 70 Climbing Stairs]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem70_ClimbingStairs.java)
 
-### Other Problems
+
+### Sum Related Problems
+[Problem 53 Maximum Subarray]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem53_MaximumSubarray.java)
+
 [Problem 303 Range Sum Query Immutable]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem303_RangeSumQueryImmutable.java)
 
 [Problem 304 Range Sum Query 2D Immutable]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem304_RangeSumQuery2DImmutable.java)
 
+
+### Other Problems
 [Problem 91 Decode Ways]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem91_DecodeWays.java)
 
@@ -46,10 +52,6 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 
 [Problem 198 House Robber](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem198_HouseRobber.java)
 
-
 ## Divide & Conquer
 [Problem 218 The Skyline Problem]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem218_SkylineProblem.java)
-
-[Problem 53 Maximum Subarray]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem53_MaximumSubarray.java)
