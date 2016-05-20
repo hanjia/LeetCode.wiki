@@ -31,7 +31,7 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 [Problem 70 Climbing Stairs]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem70_ClimbingStairs.java)
 
-
+### Other Problems
 [Problem 303 Range Sum Query Immutable]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem303_RangeSumQueryImmutable.java)
 
