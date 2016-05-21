@@ -39,8 +39,16 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 [Problem 303 Range Sum Query Immutable]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem303_RangeSumQueryImmutable.java)
 
+##### Key Points:
+1. Using DP to create sums (from 0 to index) and cache the sums into an array
+2. To get result: sums[j] - sums[i] 
+
 [Problem 304 Range Sum Query 2D Immutable]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem304_RangeSumQuery2DImmutable.java)
+
+##### Key Points:
+1. Using DP to create sums (from 0 to index) and cache the sums into a 2D array
+2. To get result: sums(ABCD) = sums(OD) - sums(OB) - sums(OC) + sums(OA)
 
 
 ### Other Problems
