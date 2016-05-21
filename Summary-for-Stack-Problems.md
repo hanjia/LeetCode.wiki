@@ -1,7 +1,7 @@
 3 problems in total
 
 [Problem 20 Valid Parentheses]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem20_ValidParentheses.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem20_ValidParentheses.java)
 
 ##### Key Points:
 1. Traverse the array and use a stack to store all the opening parentheses (e.g."(", "{", "[") encountered. 
@@ -9,7 +9,7 @@
 3. Time Complexity: O(n), Space Complexity: O(n)
 
 [Problem 32 Longest Validate Parentheses]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem32_LongestValidParentheses.java)
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem32_LongestValidParentheses.java)
 
 [Problem 71 Simplify Path](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem71_SimplifyPath.java)
 
