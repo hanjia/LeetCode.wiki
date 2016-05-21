@@ -12,3 +12,5 @@
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem32_LongestValidParentheses.java)
 
 [Problem 71 Simplify Path](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem71_SimplifyPath.java)
+
+[Problem Flatten Nested List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem341_FlattenNestedListIterator.java)
