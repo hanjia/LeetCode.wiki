@@ -28,9 +28,6 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 [Problem 63 Unique Paths 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem63_UniquePaths2.java)
 
-[Problem 70 Climbing Stairs]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem70_ClimbingStairs.java)
-
 
 ### Sum Related Problems
 [Problem 53 Maximum Subarray]
@@ -51,10 +48,14 @@ This is a classical Dynamic Programming problem. The detail about the algorithm 
 2. To get result: sums(ABCD) = sums(OD) - sums(OB) - sums(OC) + sums(OA)
 
 
-### Other Problems
+### Stair Problems (One step or two steps)
+[Problem 70 Climbing Stairs]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem70_ClimbingStairs.java)
+
 [Problem 91 Decode Ways]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem91_DecodeWays.java)
 
+### Other Problems
 [Problem 102 Triangle]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem120_Triangle.java)
 
