@@ -13,4 +13,4 @@
 
 [Problem 71 Simplify Path](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem71_SimplifyPath.java)
 
-[Problem Flatten Nested List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem341_FlattenNestedListIterator.java)
+[Problem 341 Flatten Nested List Iterator](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem341_FlattenNestedListIterator.java)
