@@ -2,7 +2,7 @@
 ## Depth First Search
 
 ### In-Order Traversal
-[Problem 94 Binary Search Tree Inorder Traversal]
+[Problem 94 Binary Tree Inorder Traversal]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem94_BinaryTreeInOrderTraversal.java)
 
 #### Key Point:
