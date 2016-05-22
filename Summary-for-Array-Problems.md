@@ -12,12 +12,10 @@
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem18_4Sum.java)
 
 
-#### Key Points: 
-1) Sort the array if necessary; 
-
-2) Use hash map to store the value examined; 
-
-3) Set two pointers - one at the start and the other at the end 
+##### Key Points: 
+1. Sort the array if necessary; 
+2. Use hash map to store the value examined; 
+3. Set two pointers - one at the start and the other at the end 
 
 
 ## In-place Removal Problems
@@ -30,15 +28,20 @@
 [Problem 27 Remove Element]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
 
-[Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
-
-#### Key Points: 
+##### Key Points: 
 
 1) Traverse the array once - Time Complexity (n); 
 
 2) Use two pointers  - One to track the result rear and the other to traverse the array
 
 3) Swap the first and second pointer's value
+
+
+## Group Elements Problems
+
+[Problem 75 Sort Colors](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem75_SortColors.java)
+
+[Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
 
 
 ## Search Position Problems
@@ -111,8 +114,6 @@ Two Pointers
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem280_WiggleSort.java)
 
 [Problem 31 Next Permutation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem31_NextPermutation.java)
-
-[Problem 75 Sort Colors](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem75_SortColors.java)
 
 [Problem 189 Rotate Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem189_RotateArray.java)
