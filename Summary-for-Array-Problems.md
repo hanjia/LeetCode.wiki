@@ -103,7 +103,7 @@ Binary Search
 
 [Problem 55 Jump Game](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem55_JumpGame.java)
 
-Use a variable to track max
+Use a variable to track max distance can be reached
 
 [Problem 11 Container With Most Water](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem11_ContainerWithMostWater.java)
 
