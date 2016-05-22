@@ -44,6 +44,10 @@
 
 [Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
 
+##### Key Points:
+1. Two pointers: one to traverse and find non-zero elements; the other track zeroes. Swap two values.
+
+
 ## Search Position Problems
 [Problem 33 Search in Rotated Sorted Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem33_SearchInRotatedSortedArray.java)
