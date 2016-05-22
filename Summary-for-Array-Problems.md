@@ -30,7 +30,7 @@
 
 ##### Key Points: 
 1. Traverse the array once - Time Complexity (n); 
-2. Use two pointers  - One to track the result rear and the other to traverse the array
+2. Use two pointers  - One to track the rear of result array and the other to traverse the array
 3. Swap the first and second pointer's value
 
 [Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
