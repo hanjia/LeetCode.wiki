@@ -107,7 +107,7 @@ Use a variable to track max distance can be reached
 
 [Problem 11 Container With Most Water](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem11_ContainerWithMostWater.java)
 
-Two Pointers
+Two Pointers: move the one that has lower height
 
 [Problem 280 Wiggle Sort]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem280_WiggleSort.java)
