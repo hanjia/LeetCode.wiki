@@ -29,12 +29,9 @@
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
 
 ##### Key Points: 
-
-1) Traverse the array once - Time Complexity (n); 
-
-2) Use two pointers  - One to track the result rear and the other to traverse the array
-
-3) Swap the first and second pointer's value
+1. Traverse the array once - Time Complexity (n); 
+2. Use two pointers  - One to track the result rear and the other to traverse the array
+3. Swap the first and second pointer's value
 
 
 ## Group Elements Problems
@@ -42,7 +39,6 @@
 [Problem 75 Sort Colors](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem75_SortColors.java)
 
 [Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
-
 
 ## Search Position Problems
 [Problem 33 Search in Rotated Sorted Array]
@@ -57,11 +53,9 @@
 [Problem 35 Search Insert Position]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem35_SearchInsertPosition.java)
 
-#### Key Points: 
-
-1) Follow binary search approach; 
-
-2) Pay special attention to edge cases and duplicates when determining the half for the next round.
+##### Key Points: 
+1. Follow binary search approach; 
+2. Pay special attention to edge cases and duplicates when determining the half for the next round.
 
 
 ## Combination/Permutation Problems
@@ -88,8 +82,7 @@
 
 [Problem 89 Grey Code](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem89_GrayCode.java)
 
-#### Key Points: 
-
+##### Key Points: 
 Use recursion to implement backtracking
 
 
