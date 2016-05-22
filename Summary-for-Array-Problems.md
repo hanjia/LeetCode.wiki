@@ -30,7 +30,7 @@
 [Problem 27 Remove Element]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
 
-[Problem 283 Move Zeroes]()
+[Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
 
 #### Key Points: 
 
