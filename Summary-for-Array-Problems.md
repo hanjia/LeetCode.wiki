@@ -28,15 +28,12 @@
 [Problem 27 Remove Element]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem27_RemoveElement.java)
 
+[Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
+
 ##### Key Points: 
 1. Traverse the array once - Time Complexity (n); 
 2. Use two pointers  - One to track the rear of result array and the other to traverse the array
 3. Swap the first and second pointer's value
-
-[Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
-
-##### Key Points:
-1. Two pointers: one to traverse and find non-zero elements; the other track zeroes. Swap two values.
 
 
 ## Group Elements Problems
