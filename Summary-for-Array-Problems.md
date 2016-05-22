@@ -33,6 +33,11 @@
 2. Use two pointers  - One to track the result rear and the other to traverse the array
 3. Swap the first and second pointer's value
 
+[Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
+
+##### Key Points:
+1. Two pointers: one to traverse and find non-zero elements; the other track zeroes. Swap two values.
+
 
 ## Group Elements Problems
 
@@ -41,11 +46,6 @@
 ##### Key Points:
 1. Get count for each element through traversal: l,n,m
 2. Set first l elements to 0, then n elements to 1, and m elements to 2
-
-[Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
-
-##### Key Points:
-1. Two pointers: one to traverse and find non-zero elements; the other track zeroes. Swap two values.
 
 
 ## Search Position Problems
