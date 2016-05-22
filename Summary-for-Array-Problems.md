@@ -38,6 +38,10 @@
 
 [Problem 75 Sort Colors](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem75_SortColors.java)
 
+##### Key Points:
+1. Get count for each element through traversal: l,n,m
+2. Set first l elements to 0, then n elements to 1, and m elements to 2
+
 [Problem 283 Move Zeroes](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem283_MoveZeroes.java)
 
 ## Search Position Problems
