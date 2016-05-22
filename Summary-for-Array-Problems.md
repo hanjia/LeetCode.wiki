@@ -94,7 +94,8 @@ Use recursion to implement backtracking
 ## Other Questions 
 [Problem 66 Plus One](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem66_PlusOne.java)
 
-Iteration 
+##### Key Points: 
+Iteration and check whether another digit is needed 
 
 [Problem 278 First Bad Version](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem278_FirstBadVersion.java)
 
