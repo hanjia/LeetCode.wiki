@@ -24,6 +24,10 @@
 
 [Problem 119 Pascal Triangle 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem119_PascalTriangle2.java)
 
+##### Key Points:
+Use Pascal Triangle's characteristic: Current Row's ith element = Previous Row's (i-1)th + Previous Row's ith element; 
+
+
 [Problem 231 Power Of Two](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem231_PowerOfTwo.java)
 
 [Problem 296 Best Meeting Point](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem296_BestMeetingPoint.java)
@@ -35,5 +39,4 @@
 [Problem 223 Basic Calculator](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem224_BasicCalculator.java)
 
 ##### Key Points:
-
 
