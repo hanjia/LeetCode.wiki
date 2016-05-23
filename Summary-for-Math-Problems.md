@@ -4,7 +4,17 @@
 
 [Problem 29 Divide Two Integers](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem29_DivideTwoIntegers.java)
 
+##### Key Points:
+1. Need to use shift since multiplication is not allowed
+2. Find a number that is 2's power so its multiplication result with divisor can be closet to divisor
+3. Use long type instead of integer during the calculation to avoid overflow
+
 [Problem 43 Multiply Strings](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem43_MultiplyStrings.java)
+
+##### Key Points:
+1. Reverse two strings.
+2. Compute each digit and store in an array.
+3. Process each element in the array to see whether a carry on exists.
 
 [Problem 50 Power](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem50_Power.java)
 
