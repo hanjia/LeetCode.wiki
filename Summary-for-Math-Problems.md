@@ -17,3 +17,7 @@
 [Problem 231 Power Of Two](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem231_PowerOfTwo.java)
 
 [Problem 296 Best Meeting Point](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem296_BestMeetingPoint.java)
+
+##### Key Points:
+1. Manhattan Distance or Euclidean Distance
+2. Find Median
