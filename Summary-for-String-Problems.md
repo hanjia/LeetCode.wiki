@@ -26,6 +26,11 @@
 2. Traverse the two strings at the same time, and always increment the counter for the character in the first string while decrement the counter for the character in the second string.
 3. Time Complexity: O(n), Space Complexity: 1.
 
+[Problem 49 Group Anagrams]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem49_GroupAnagrams.java)
+
+##### Key Points:
+First group and store in a map. Then sort the strings in a group.
 
 [Problem 288 Unique Word Abbreviation](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem288_UniqueWordAbbreviation.java)
 
@@ -106,12 +111,6 @@ Need to use a comparator to sort the array: (s1 + s2) VS. (s2 + s1)
 
 [Problem 38 Count And Say]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem38_CountAndSay.java)
-
-[Problem 49 Group Anagrams]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem49_GroupAnagrams.java)
-
-##### Key Points:
-First group and store in a map. Then sort the strings in a group.
 
 [Problem 10 Regular Expression Matching](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem10_RegularExpressionMatching.java)
 
