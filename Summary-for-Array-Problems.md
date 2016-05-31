@@ -62,6 +62,12 @@
 1. Follow binary search approach; 
 2. Pay special attention to edge cases and duplicates when determining the half for the next round.
 
+[Problem 278 First Bad Version](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem278_FirstBadVersion.java)
+
+##### Key Points
+1. Binary search
+2. Move left to mid + 1 or move right to mid
+3. Left pointer will track the result
 
 ## Combination/Permutation Problems
 [Problem 77 Combinations](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem77_Combinations.java)
@@ -96,10 +102,6 @@ Use recursion to implement backtracking
 
 ##### Key Points: 
 Iteration and check whether another digit is needed 
-
-[Problem 278 First Bad Version](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem278_FirstBadVersion.java)
-
-Binary Search
 
 [Problem 55 Jump Game](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem55_JumpGame.java)
 
