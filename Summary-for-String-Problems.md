@@ -1,5 +1,11 @@
 24 problems in total
 
+Hash Table
+Number-String Conversion
+Palindrome
+Backtracking
+
+
 ## Hash Table
 [Problem 3 Find Longest Sub String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem3_LongestSubstring.java)
