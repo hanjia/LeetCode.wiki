@@ -9,6 +9,8 @@
 2. Use two pointers: The start pointer will be used to track the start of the substring. The end pointer will keep moving towards the end of the string. Once the end pointer reached a duplicate char, the start pointer will be reset to the next char.
 3. Time Complexity: O(n), Space Complexity: 1.
 
+[Problem 76 Minimum Window Substring](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem76_MinimumWindowSubstring.java)
+
 [Problem 30 Substring With Concatenation Of All Words]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
 
@@ -36,8 +38,6 @@ First group and store in a map. Then sort the strings in a group.
 
 ##### Key Points:
 Create a Hash map to store mapping between abbreviated string and a set of strings. 
-
-[Problem 76 Minimum Window Substring](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem76_MinimumWindowSubstring.java)
 
 
 ## Number-String Conversion
