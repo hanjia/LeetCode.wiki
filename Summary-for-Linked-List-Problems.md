@@ -13,7 +13,7 @@
 2) Start by pushing the first node of each list into queue
 
 
-## Swap Node Problems 
+## Swap Node/Reverse List Problems 
 [Problem 24 Swap Nodes In Pairs]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem24_SwapNodeInPair.java)
 
