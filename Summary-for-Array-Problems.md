@@ -59,8 +59,9 @@
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem35_SearchInsertPosition.java)
 
 ##### Key Points: 
-1. Follow binary search approach; 
-2. Pay special attention to edge cases and duplicates when determining the half for the next round.
+1. Binary search
+2. Move left to mid + 1 or move right to mid - 1
+3. Left pointer will track the result
 
 [Problem 278 First Bad Version](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem278_FirstBadVersion.java)
 
