@@ -33,7 +33,8 @@
 
 [Problem 92 Reverse Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem92_ReverseLinkedList2.java)
 
-[Problem 206 Reverse Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem206_ReverseLinkedList.java)
+#### Key Points:
+Reversing problems need to use three points, and take four steps for each pair of nodes 
 
 ## Remove Element Problems
 [Problem 19 Remove Nth Node From End Of Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem19_RemoveNthNodeFromEndOfList.java)
