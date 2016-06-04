@@ -27,8 +27,6 @@
 
 3) Swap nodes in between
 
-![Swap Node](https://github.com/hanjia/LeetCode/blob/master/LinkedListNodeSwap.png)
-
 [Problem 206 Reverse Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem206_ReverseLinkedList.java)
 
 [Problem 92 Reverse Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem92_ReverseLinkedList2.java)
