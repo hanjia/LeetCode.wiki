@@ -14,24 +14,27 @@
 
 
 ## Swap Node/Reverse List Problems 
-[Problem 24 Swap Nodes In Pairs]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem24_SwapNodeInPair.java)
-
-#### Key Points:
-Use three pointers: previous, current and next
 
 [Problem 206 Reverse Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem206_ReverseLinkedList.java)
 
 #### Key Points:
-Same as above
+Use three pointers: previous, current and next
+
+[Problem 24 Swap Nodes In Pairs]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem24_SwapNodeInPair.java)
+
+#### Key Points:
+1) Need to use a dummy node, and two pointers for reversing
 
 [Problem 25 Reverse Nodes in K-Group]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem25_ReverseNodesInKGroup.java)
 
 #### Key Points:
-1) In the main function, use two pointers to traverse: previous and current. When current reaches k, just reverse nodes between previous (as starting point) and current's next node (as ending point).
+1) Need to use a dummy node
 
-2) In the reverse function, another two pointers are needed: previous and current. The previous to track the last node in the group after reversal so we can return and attach it to the part afterwards. 
+2) In the main function, use two pointers to traverse: previous and current. When current reaches k, just reverse nodes between previous (as starting point) and current's next node (as ending point).
+
+3) In the reverse function, another two pointers are needed: previous and current. The previous to track the last node in the group after reversal so we can return and attach it to the part afterwards. 
 
 
 [Problem 92 Reverse Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem92_ReverseLinkedList2.java)
