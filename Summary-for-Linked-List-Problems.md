@@ -17,22 +17,27 @@
 [Problem 24 Swap Nodes In Pairs]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem24_SwapNodeInPair.java)
 
+#### Key Points:
+Use three pointers: previous, current and next
+
+[Problem 206 Reverse Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem206_ReverseLinkedList.java)
+
+#### Key Points:
+Same as above
+
 [Problem 25 Reverse Nodes in K-Group]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem25_ReverseNodesInKGroup.java)
 
 #### Key Points:
-1) Attach a dummy node to the list
+1) Two pointers to traverse: previous and current. Reverse nodes between previous (as start) and current's next node (as end).
 
-2) Use one pointer to track previous node and another one to track end node
+2) In the reverse function, another two pointers are needed: previous and current. The previous to track the last node in the group after reversal so we can return and attach it to the part afterwards. 
 
-3) Swap nodes in between
-
-[Problem 206 Reverse Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem206_ReverseLinkedList.java)
 
 [Problem 92 Reverse Linked List 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem92_ReverseLinkedList2.java)
 
 #### Key Points:
-Reversing problems need to use three points, and take four steps for each pair of nodes 
+Use the same reverse function as above to reverse the node between m and n
 
 ## Remove Element Problems
 [Problem 19 Remove Nth Node From End Of Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem19_RemoveNthNodeFromEndOfList.java)
