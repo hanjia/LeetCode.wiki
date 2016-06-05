@@ -29,7 +29,7 @@ Same as above
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/linkedlist/Problem25_ReverseNodesInKGroup.java)
 
 #### Key Points:
-1) Two pointers to traverse: previous and current. Reverse nodes between previous (as start) and current's next node (as end).
+1) In the main function, use two pointers to traverse: previous and current. When current reaches k, just reverse nodes between previous (as starting point) and current's next node (as ending point).
 
 2) In the reverse function, another two pointers are needed: previous and current. The previous to track the last node in the group after reversal so we can return and attach it to the part afterwards. 
 
