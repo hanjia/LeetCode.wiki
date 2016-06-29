@@ -1,13 +1,3 @@
-1. Hash Table
-
-2. Number-String Conversion
-
-3. Palindrome
-
-4. Backtracking
-
-5. Other
-
 24 problems in total
 ***
 
