@@ -16,8 +16,22 @@ Use a stack to store parent nodes
 
 [Problem 114 Flatten Binary Tree To Linked List](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem114_FlattenBinaryTreeToLinkedList.java)
 
+## Breadth First Search
+[Problem 102 Binary Tree Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem102_BinaryTreeLevelOrderTraversal.java)
 
-### Traversal (backtracking) through recursion
+[Problem 107 Binary Tree Level Order Traversal 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem107_BinaryTreeLevelOrderTraversal2.java)
+
+[Problem 103 Binary Tree Zigzag Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem103_BinaryTreeZigzagLevelOrderTraversal.java)
+
+[Problem 314 Binary Tree Vertical Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem314_BinaryTreeVerticalOrderTraversal.java) Use a hashmap to store vertical column values
+
+[Problem 98 Validate Binary Search Tree]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java) Could be solved by using in-order traversal as well
+
+#### Key Points:
+Use a queue to store previous nodes
+
+## Traversal (backtracking) through recursion
 
 * Comparison
 
@@ -48,20 +62,7 @@ Use a stack to store parent nodes
 [Problem 298 Binary Tree Longest Consecutive Sequence](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem298_BinaryTreeLongestConsecutiveSequence.java)
 
 
-## Breadth First Search
-[Problem 102 Binary Tree Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem102_BinaryTreeLevelOrderTraversal.java)
 
-[Problem 107 Binary Tree Level Order Traversal 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem107_BinaryTreeLevelOrderTraversal2.java)
-
-[Problem 103 Binary Tree Zigzag Level Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem103_BinaryTreeZigzagLevelOrderTraversal.java)
-
-[Problem 314 Binary Tree Vertical Order Traversal](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem314_BinaryTreeVerticalOrderTraversal.java) Use a hashmap to store vertical column values
-
-[Problem 98 Validate Binary Search Tree]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem98_ValidateBinarySearchTree.java) Could be solved by using in-order traversal as well
-
-#### Key Points:
-Use a queue to store previous nodes
 
 ## Tree Conversion/Construction
 
