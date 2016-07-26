@@ -5,6 +5,8 @@
 [Problem 94 Binary Tree Inorder Traversal]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem94_BinaryTreeInOrderTraversal.java)
 
+[Problem 230 Kth Smallest Element In BST](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem230_KthSmallestElementInBST.java)
+
 #### Key Point:
 Use a stack to store parent nodes
 
