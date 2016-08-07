@@ -4,7 +4,7 @@ Welcome to Han's LeetCode wiki!
 
 [Dynamic Programming Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Dynamic-Programming-Problems)
 
-{Divide-And-Conquer Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Divide-and-Conquer-Problems)
+[Divide-And-Conquer Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Divide-and-Conquer-Problems)
 
 [Linked List Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Linked-List-Problems)
 
