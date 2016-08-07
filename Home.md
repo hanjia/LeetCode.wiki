@@ -17,3 +17,5 @@ Welcome to Han's LeetCode wiki!
 [String Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-String-Problems)
 
 [Tree Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Tree-Problems)
+
+[Graph Problems](https://github.com/hanjia/LeetCode/wiki/Summary-for-Graph-Problems)
