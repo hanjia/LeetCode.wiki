@@ -1,4 +1,4 @@
-2 Problems in total
+2 problems in total
 
 [Problem 218 The Skyline Problem]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dpdq/Problem218_SkylineProblem.java)
