@@ -119,3 +119,7 @@ Two Pointers: move the one that has lower height
 
 [Problem 189 Rotate Array]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem189_RotateArray.java)
+
+[Problem 179 Largest Number](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem179_LargestNumber.java)
+
+[Problem 153 Find Minimum In Rotated Sorted Array](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem153_FindMinimumInRotatedSortedArray.java)
