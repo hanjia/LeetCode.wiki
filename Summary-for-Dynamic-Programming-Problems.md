@@ -1,4 +1,4 @@
-14 problems in total
+17 problems in total
 
 [Problem 72 Edit Distance]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/dp/Problem72_EditDistance.java)
