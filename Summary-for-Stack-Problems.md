@@ -1,4 +1,4 @@
-5 problems in total
+6 problems in total
 
 [Problem 20 Valid Parentheses]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem20_ValidParentheses.java)
@@ -16,3 +16,5 @@
 [Problem 341 Flatten Nested List Iterator](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem341_FlattenNestedListIterator.java)
 
 [Problem 84 Largest Rectangle In Histogram](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem84_LargestRectangleInHistogram.java)
+
+[Problem 155 Min Stack](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/stack/Problem155_MinStack.java)
