@@ -114,3 +114,8 @@ Use recursion
 [Problem 208 Implement Trie](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem208_ImplementTrie.java)
 
 [Problem 212 Word Search 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem212_WordSearch2.java)
+
+
+[Problem 347 Top K Frequent Elements](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/tree/Problem347_TopKFrequentElements.java)
+Heap
+
