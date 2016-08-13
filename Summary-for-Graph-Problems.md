@@ -1,4 +1,4 @@
-5 problems in total
+4 problems in total
 
 [Problem 127 Word Ladder](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/graph/Problem127_WordLadder.java)
 
