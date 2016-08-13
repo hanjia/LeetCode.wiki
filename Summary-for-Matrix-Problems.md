@@ -4,6 +4,9 @@
 [Problem 36 Validate Sudoku]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem36_ValidateSudoku.java)
 
+[Problem 349 Design Tic Tac Toe]
+(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem349_DesignTicTacToe.java)
+
 [Problem 48 Rotate Image]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem48_RotateImage.java)
 
