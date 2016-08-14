@@ -5,21 +5,21 @@
 [Problem 3 Find Longest Sub String]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem3_LongestSubstring.java)
 
-##### Key Points:
+#### Key Points:
 1. Create an array of integer with size as 256. The index is an ascii code for the character, and the value is the location of the most recent occurrence of the character. 
 2. Use two pointers: The start pointer will be used to track the start of the substring. The end pointer will keep moving towards the end of the string. Once the end pointer reached a duplicate char, the start pointer will be reset to the next char.
 3. Time Complexity: O(n), Space Complexity: 1.
 
 [Problem 76 Minimum Window Substring](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem76_MinimumWindowSubstring.java)
 
-##### Key Points:
-1. Similar to the longest substring without repeating character problem
+#### Key Points:
+Similar to the longest substring without repeating character problem
 
 
 [Problem 30 Substring With Concatenation Of All Words]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/string/Problem30_SubstringWithConcatenationOfAllWords.java)
 
-##### Key Points:
+#### Key Points:
 1. Create a Hash map for the frequency of each word in the array. 
 2. Need to pay attention to two special cases: duplicates of a matching word ("foofoofoobar"); multiple results in a row ("foobarfoobar")
 3. Time Complexity: O(n), Space Complexity: O(m * n).
