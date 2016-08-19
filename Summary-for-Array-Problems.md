@@ -70,6 +70,8 @@
 2. Move left to mid + 1 or move right to mid
 3. Left pointer will track the result
 
+[Problem 153 Find Minimum In Rotated Sorted Array](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem153_FindMinimumInRotatedSortedArray.java)
+
 ## Combination/Permutation Problems
 [Problem 77 Combinations](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem77_Combinations.java)
 
@@ -121,7 +123,5 @@ Two Pointers: move the one that has lower height
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem189_RotateArray.java)
 
 [Problem 179 Largest Number](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem179_LargestNumber.java)
-
-[Problem 153 Find Minimum In Rotated Sorted Array](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem153_FindMinimumInRotatedSortedArray.java)
 
 [Problem 88 Merge Two Sorted Array](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem88_MergeTwoSortedArray.java)
