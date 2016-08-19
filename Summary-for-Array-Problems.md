@@ -90,10 +90,6 @@
 
 [Problem 90 Subsets 2](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem90_Subsets2.java)
 
-
-[Problem 79 Word Search]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem79_WordSearch.java)
-
 [Problem 89 Grey Code](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/array/Problem89_GrayCode.java)
 
 ##### Key Points: 
