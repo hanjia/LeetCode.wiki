@@ -28,6 +28,3 @@ Diagonal Swap + Upside Down Swap
 [Problem 240 Search 2D Matrix 2]
 (https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem240_Search2DMatrix2.java)
 
-
-[Problem 79 Word Search]
-(https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/matrix/Problem79_WordSearch.java)
