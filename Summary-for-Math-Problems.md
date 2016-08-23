@@ -1,4 +1,4 @@
-10 problems in total
+11 problems in total
 
 [Problem 7 Reverse Integer](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem7_ReverseInteger.java)
 
