@@ -40,3 +40,5 @@ Use Pascal Triangle's characteristic: Current Row's ith element = Previous Row's
 
 ##### Key Points:
 
+
+[Problem 149 Max Points On A Line](https://github.com/hanjia/LeetCode/blob/master/src/main/java/org/hanjia/leetcode/math/Problem149_MaxPointsOnALine.java)
